@@ -1,46 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://ferrisintech.github.io/reflectiq_www/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://reflectiq.ferrisintech.workers.dev/</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://ferrisintech.github.io/reflectiq_www/assets/01_win_rate.png</image:loc>
-      <image:title>ReflectIQ Personal Sales Win Rate Dashboard</image:title>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png</image:loc>
+      <image:caption>ReflectIQ Personal Sales Win Rate Dashboard</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ferrisintech.github.io/reflectiq_www/assets/02_log_call.png</image:loc>
-      <image:title>ReflectIQ Rapid Call Logging in Under 5 Seconds</image:title>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.png</image:loc>
+      <image:caption>ReflectIQ Rapid Call Logging in Under 5 Seconds</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ferrisintech.github.io/reflectiq_www/assets/03_trends.png</image:loc>
-      <image:title>ReflectIQ Sales Performance Trends and Conversion Analytics</image:title>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/03_trends.png</image:loc>
+      <image:caption>ReflectIQ Sales Performance Trends and Conversion Analytics</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ferrisintech.github.io/reflectiq_www/assets/04_ai_coach.png</image:loc>
-      <image:title>ReflectIQ On-Device AI Personal Sales Coach</image:title>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/04_ai_coach.png</image:loc>
+      <image:caption>ReflectIQ On-Device AI Personal Sales Coach</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ferrisintech.github.io/reflectiq_www/assets/05_privacy.png</image:loc>
-      <image:title>ReflectIQ 100% On-Device Client Data Privacy</image:title>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/05_privacy.png</image:loc>
+      <image:caption>ReflectIQ 100% On-Device Client Data Privacy</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ferrisintech.github.io/reflectiq_www/assets/06_pdf_report.png</image:loc>
-      <image:title>ReflectIQ Executive Deal Performance PDF Report</image:title>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/06_pdf_report.png</image:loc>
+      <image:caption>ReflectIQ Executive Deal Performance PDF Report</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://ferrisintech.github.io/reflectiq_www/privacy.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://reflectiq.ferrisintech.workers.dev/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://ferrisintech.github.io/reflectiq_www/terms.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://reflectiq.ferrisintech.workers.dev/terms.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
