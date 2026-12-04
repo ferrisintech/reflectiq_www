@@ -13,7 +13,7 @@
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="google-site-verification" content="MqwZayMK6gG_MyB8wTHc-k15M5WXE8DWz-zXA59IfbE" />
   <meta name="google-site-verification" content="k4D8aUBisnzIXsfL6-VHlipOGU4wSNQ0yolx6qjuRfw" />
-  <meta name="theme-color" content="#0c0e1a">
+  <meta name="theme-color" content="#111114">
   <link rel="canonical" href="https://reflectiq.ferrisintech.workers.dev/">
   <link rel="alternate" type="text/markdown" title="LLM Context Summary" href="llms.txt">
   
@@ -146,7 +146,7 @@
             "name": "How does the on-device AI coaching work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ReflectIQ runs neural pattern-recognition algorithms locally on your device hardware. It analyzes the relationship between interaction types, communication frequency, confidence scores, and deal outcomes to deliver actionable recommendations and highlight winning behavioral patterns."
+              "text": "ReflectIQ runs fast pattern analysis locally on your iPhone without sending your notes to external servers. It compares your interaction types, confidence levels, and deal outcomes to show which habits lead to closed deals."
             }
           },
           {
@@ -174,28 +174,28 @@
   <style>
     /* ── Design Tokens ── */
     :root {
-      --bg-primary: #0c0e1a;
-      --bg-secondary: #13152a;
-      --bg-card: #1a1d35;
-      --bg-card-hover: #21244a;
-      --border-subtle: rgba(255, 255, 255, 0.07);
-      --border-accent: rgba(79, 110, 247, 0.3);
-      --text-primary: #f0f2ff;
-      --text-secondary: #9ba3c7;
-      --text-muted: #636b8a;
-      --accent-cyan: #38d9f5;
-      --accent-blue: #4f6ef7;
-      --accent-purple: #8b5cf6;
-      --accent-green: #10b981;
-      --gradient-brand: linear-gradient(135deg, #38d9f5, #4f6ef7, #8b5cf6);
-      --gradient-card: linear-gradient(180deg, rgba(26, 29, 53, 0.8) 0%, rgba(19, 21, 42, 0.95) 100%);
-      --gradient-hero: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(79, 110, 247, 0.22) 0%, transparent 70%);
-      --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.45);
-      --shadow-glow: 0 0 80px rgba(79, 110, 247, 0.16);
+      --bg-primary: #111114;
+      --bg-secondary: #18181c;
+      --bg-card: #1c1c21;
+      --bg-card-hover: #24242b;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(192, 193, 255, 0.28);
+      --text-primary: #f4f4f6;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --accent-cyan: #c0c1ff;
+      --accent-blue: #8083ff;
+      --accent-purple: #ddb7ff;
+      --accent-green: #22c55e;
+      --gradient-brand: linear-gradient(135deg, #ffffff 0%, #c0c1ff 100%);
+      --gradient-card: linear-gradient(180deg, rgba(28, 28, 33, 0.9) 0%, rgba(22, 22, 26, 0.98) 100%);
+      --gradient-hero: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(192, 193, 255, 0.08) 0%, transparent 70%);
+      --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.5);
+      --shadow-glow: 0 0 60px rgba(192, 193, 255, 0.08);
       --radius: 16px;
       --radius-sm: 10px;
       --max-width: 1120px;
-      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
     /* ── Reset & Typography ── */
@@ -234,7 +234,7 @@
       transition: background var(--transition), box-shadow var(--transition);
     }
     .top-nav.scrolled {
-      background: rgba(12, 14, 26, 0.88);
+      background: rgba(17, 17, 20, 0.9);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
       box-shadow: 0 1px 0 var(--border-subtle);
@@ -335,26 +335,16 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 18px;
+      padding: 6px 14px;
       border-radius: 100px;
-      border: 1px solid var(--border-accent);
-      background: rgba(79, 110, 247, 0.08);
-      font-size: 0.8rem;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 0.78rem;
       font-weight: 600;
-      color: var(--accent-cyan);
-      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
       margin-bottom: 24px;
-    }
-    .hero-badge .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent-cyan);
-      animation: dot-blink 2s ease-in-out infinite;
-    }
-    @keyframes dot-blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.3; }
     }
     .hero h1 {
       font-size: clamp(2.5rem, 5.5vw, 4rem);
@@ -420,13 +410,14 @@
       transition: all var(--transition);
     }
     .btn-primary {
-      background: var(--gradient-brand);
-      color: #fff;
-      box-shadow: 0 4px 22px rgba(79, 110, 247, 0.28);
+      background: #ffffff;
+      color: #111114;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
     }
     .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 36px rgba(79, 110, 247, 0.4);
+      transform: translateY(-1px);
+      background: #f4f4f6;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
     .btn-ghost {
       background: rgba(255, 255, 255, 0.05);
@@ -1103,18 +1094,16 @@
   <main>
     <!-- ── Hero ── -->
     <section class="hero" id="hero">
-      <div class="hero-orb"></div>
       <div class="hero-content reveal">
         <div class="hero-badge">
-          <span class="dot"></span>
-          Your Personal Sales Tracker &bull; Not Another CRM
+          Personal Sales Tracker &bull; iOS App
         </div>
         <h1>
-          Your Personal Sales Tracker.<br>
-          <span class="gradient-text">Know Why You Win.</span>
+          Know why you win deals.<br>
+          <span class="gradient-text">Without touching your CRM.</span>
         </h1>
         <p class="hero-subtitle">
-          Track every sales conversation. Measure your win rate, understand your performance, and improve your next deal &mdash; without adding another CRM.
+          Log any call or meeting in 3 seconds. Track your real win rate, spot which channels convert, and keep every client note privately on your iPhone.
         </p>
         <div class="hero-cta-group">
           <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
@@ -1147,20 +1136,20 @@
     <div class="stats-section reveal">
       <div class="stats-grid">
         <div>
-          <div class="stat-number">Rapid</div>
-          <div class="stat-label">Fast Logging in a Few Taps</div>
+          <div class="stat-number">~3 sec</div>
+          <div class="stat-label">To log a call, meeting, or email</div>
         </div>
         <div>
           <div class="stat-number">100%</div>
-          <div class="stat-label">On-Device Client Interaction Data</div>
+          <div class="stat-label">Notes stored locally on your iPhone</div>
         </div>
         <div>
           <div class="stat-number">0</div>
-          <div class="stat-label">Cloud Databases for Your Notes</div>
+          <div class="stat-label">Accounts, logins, or cloud servers</div>
         </div>
         <div>
-          <div class="stat-number">Offline</div>
-          <div class="stat-label">Works Anywhere Without an Account</div>
+          <div class="stat-number">iOS 16+</div>
+          <div class="stat-label">Native app, works fully offline</div>
         </div>
       </div>
     </div>
@@ -1187,9 +1176,9 @@
     <section class="section features-section" id="features">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Engineered for High-Stakes Selling</span>
-          <h2 class="section-title">Everything you need to turn<br>conversations into closed deals</h2>
-          <p class="section-desc">Designed specifically for elite individual sales professionals who require data-driven self-awareness without bureaucratic CRM bloat.</p>
+          <span class="section-label">Built for the Rep, Not the VP</span>
+          <h2 class="section-title">Everything you need to learn<br>from your own pipeline</h2>
+          <p class="section-desc">Company CRMs are built for management forecasting. ReflectIQ is a fast, private notebook for your own calls, objections, and closing habits.</p>
         </div>
         <div class="features-grid">
           <!-- 1 -->
@@ -1213,8 +1202,8 @@
             <div class="feature-icon purple">
               <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
             </div>
-            <h3>On-Device AI Coaching</h3>
-            <p>Intelligent neural pattern detection runs locally on your iPhone. It spots deal fatigue, flags closing hesitations, and delivers proactive coaching tips before your next meeting.</p>
+            <h3>On-Device Pattern Coaching</h3>
+            <p>Fast local pattern analysis runs right on your iPhone — no external AI APIs. It surfaces which channels close best, when your confidence dips, and where deals stall.</p>
           </article>
           <!-- 4 -->
           <article class="feature-card reveal">
@@ -1333,24 +1322,24 @@
       <div class="section-inner">
         <div class="section-header-center reveal">
           <span class="section-label">Simple Workflow</span>
-          <h2 class="section-title">Start improving in 3 effortless steps</h2>
-          <p class="section-desc">No lengthy onboarding or CRM setups. Download, log your first conversation in seconds, and start uncovering patterns.</p>
+          <h2 class="section-title">Three steps after every call</h2>
+          <p class="section-desc">No setup wizards or CRM syncing. Open the app, log your last conversation in seconds, and see what is actually driving your wins.</p>
         </div>
         <div class="steps-row">
           <div class="step reveal">
             <div class="step-number">1</div>
-            <h3>Rapid Interaction Log</h3>
-            <p>Right after a call, meeting, or email: select channel, mark outcome (won, lost, pending), and tap your confidence score. Done in seconds.</p>
+            <h3>Log in 3 Seconds</h3>
+            <p>Right after a call, meeting, or email: pick the channel, tap the outcome (won, lost, pending), and rate your confidence.</p>
           </div>
           <div class="step reveal">
             <div class="step-number">2</div>
-            <h3>Receive On-Device AI Insights</h3>
-            <p>Local machine intelligence examines your interaction velocity, confidence scores, and win rates to generate actionable recommendations.</p>
+            <h3>Spot What Works</h3>
+            <p>On-device pattern analysis compares your channels, confidence levels, and objections to show what separates wins from stalled deals.</p>
           </div>
           <div class="step reveal">
             <div class="step-number">3</div>
-            <h3>Reflect &amp; Elevate Performance</h3>
-            <p>Use real behavioral data to eliminate closing blind spots, refine your pitch strategy, and consistently hit quota.</p>
+            <h3>Adjust Before the Next Call</h3>
+            <p>Walk into your next conversation knowing which channel converts best and which habits are quietly costing you deals.</p>
           </div>
         </div>
       </div>
@@ -1426,7 +1415,7 @@
               <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
             </button>
             <div class="faq-answer">
-              <p>ReflectIQ runs neural pattern-recognition algorithms directly on your device hardware without requiring external AI API calls. It analyzes interaction frequency, confidence variations, and closing outcomes to surface actionable coaching tips that help you optimize negotiation momentum.</p>
+              <p>ReflectIQ runs fast pattern analysis directly on your iPhone without sending your notes to external servers. It compares interaction channels, confidence levels, and closing outcomes to show which habits lead to won deals.</p>
             </div>
           </div>
           <!-- Q5 -->
@@ -1456,8 +1445,8 @@
     <!-- ── Bottom CTA ── -->
     <section class="bottom-cta">
       <div class="bottom-cta-inner reveal">
-        <h2>Start Winning More Deals Today</h2>
-        <p>Join sales professionals who use ReflectIQ to sharpen their closing skills with complete privacy and zero friction.</p>
+        <h2>Start Tracking Your Real Win Rate</h2>
+        <p>Download ReflectIQ for iPhone — log your first call in 3 seconds with zero account setup.</p>
         <div class="hero-cta-group">
           <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="bottom_cta">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
