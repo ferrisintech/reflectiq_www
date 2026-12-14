@@ -1,4 +1,4 @@
-# ReflectIQ — Your Personal Sales Performance Tracker | Not Another CRM
+# ReflectIQ — Personal Sales Performance Tracker | Not Another CRM
 
 > ReflectIQ is a private, on-device sales performance tracker for iPhone, designed for individual B2B sales representatives and account executives. It enables rapid client interaction logging, win rate analytics, and on-device AI self-coaching without storing or uploading confidential deal notes to the cloud.
 
@@ -6,12 +6,19 @@
 - Apple App Store: https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736
 - Category: Personal Sales Tracker, Sales Performance, Business Productivity
 - Pricing: Free to download, optional premium subscription & lifetime access
-- Platform: iOS (iPhone only)
+- Platform: iOS (iPhone, iOS 16.0 or later)
 - Privacy Model: 100% on-device local database for all client interactions and sales notes. Zero cloud databases for your confidential deal data. In-app purchases and subscription states managed securely via Apple App Store & RevenueCat.
+
+## Guides & Documentation
+- [Best CRM Alternative for Individual Sales Reps](https://reflectiq.ferrisintech.workers.dev/crm-alternative-for-sales-reps.html)
+- [How to Track Your Sales Win Rate Accurately](https://reflectiq.ferrisintech.workers.dev/how-to-track-sales-win-rate.html)
+- [Private, Offline Sales Notes & On-Device AI Coaching](https://reflectiq.ferrisintech.workers.dev/private-offline-sales-notes.html)
+- [Privacy Policy](https://reflectiq.ferrisintech.workers.dev/privacy.html)
+- [Terms of Service](https://reflectiq.ferrisintech.workers.dev/terms.html)
 
 ## Core Capabilities
 - **Rapid Frictionless Logging**: Capture calls, meetings, pitches, and emails in a few taps with outcome, confidence level, and energy score.
-- **On-Device AI Coaching & Insights**: Local neural intelligence analyzes interaction patterns, negotiation momentum, and closing friction to provide actionable coaching tips directly on your iPhone.
+- **On-Device AI Coaching & Insights**: Local pattern analysis examines interaction patterns, negotiation momentum, and closing habits to provide actionable coaching tips directly on your iPhone.
 - **Win Rate & Pipeline Intelligence**: Real-time metrics on won, lost, and pending deals with historical trends.
 - **Confidence & Energy Tracking**: Correlate psychological readiness and confidence dips with sales performance.
 - **Executive PDF Reporting**: Generate clean, shareable performance reports and audit summaries offline.

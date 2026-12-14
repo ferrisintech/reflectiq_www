@@ -5,17 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- Primary Meta Tags -->
-  <title>ReflectIQ — Your Personal Sales Performance Tracker | Not Another CRM</title>
-  <meta name="title" content="ReflectIQ — Your Personal Sales Performance Tracker | Not Another CRM">
-  <meta name="description" content="ReflectIQ is your personal sales tracker. Track every sales conversation, measure win rate, understand your performance, and improve your next deal — without adding another CRM. 100% on-device interaction data.">
-  <meta name="keywords" content="personal sales tracker, sales performance tracker, not another CRM, private sales notes, win rate tracker, on-device AI sales coach, offline sales tracker, sales interaction tracker">
+  <title>ReflectIQ — Personal Sales Performance Tracker | Not a CRM</title>
+  <meta name="title" content="ReflectIQ — Personal Sales Performance Tracker | Not a CRM">
+  <meta name="description" content="Track every sales call in 3s, measure your real win rate, and get on-device AI coaching on iPhone — without touching a CRM. 100% private & offline.">
   <meta name="author" content="FerrisTech Marcin Miłoszewski">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="google-site-verification" content="MqwZayMK6gG_MyB8wTHc-k15M5WXE8DWz-zXA59IfbE" />
   <meta name="google-site-verification" content="k4D8aUBisnzIXsfL6-VHlipOGU4wSNQ0yolx6qjuRfw" />
   <meta name="theme-color" content="#111114">
   <link rel="canonical" href="https://reflectiq.ferrisintech.workers.dev/">
-  <link rel="alternate" type="text/markdown" title="LLM Context Summary" href="llms.txt">
+  <link rel="alternate" type="text/markdown" title="LLM Context Summary" href="https://reflectiq.ferrisintech.workers.dev/llms.txt">
   
   <!-- Apple Smart App Banner -->
   <meta name="apple-itunes-app" content="app-id=6803503736">
@@ -24,30 +23,33 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://reflectiq.ferrisintech.workers.dev/">
   <meta property="og:site_name" content="ReflectIQ">
-  <meta property="og:title" content="ReflectIQ — Your Personal Sales Tracker | Not Another CRM">
-  <meta property="og:description" content="Track every sales conversation, understand your win rate patterns, and improve your next deal. Your confidential sales notes stay on your device.">
-  <meta property="og:image" content="https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png">
-  <meta property="og:image:width" content="1206">
-  <meta property="og:image:height" content="2622">
-  <meta property="og:image:alt" content="ReflectIQ Personal Sales Win Rate Dashboard">
+  <meta property="og:title" content="ReflectIQ — Personal Sales Performance Tracker | Not Another CRM">
+  <meta property="og:description" content="Log any sales call in 3s, understand your real win rate patterns, and keep confidential client notes 100% on your iPhone.">
+  <meta property="og:image" content="https://reflectiq.ferrisintech.workers.dev/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ReflectIQ Personal Sales Performance Tracker for iPhone">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://reflectiq.ferrisintech.workers.dev/">
-  <meta name="twitter:title" content="ReflectIQ — Your Personal Sales Tracker | Not Another CRM">
+  <meta name="twitter:title" content="ReflectIQ — Personal Sales Performance Tracker | Not Another CRM">
   <meta name="twitter:description" content="Track every sales conversation, measure your win rate, and improve your next deal — without adding another CRM. 100% on-device interaction data.">
-  <meta name="twitter:image" content="https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png">
+  <meta name="twitter:image" content="https://reflectiq.ferrisintech.workers.dev/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="ReflectIQ Personal Sales Performance Tracker for iPhone">
   <meta name="twitter:creator" content="@ferrisintech">
 
   <!-- Favicons -->
-  <link rel="icon" type="image/png" href="assets/app_icon.png">
-  <link rel="apple-touch-icon" href="assets/app_icon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
 
-  <!-- Fonts -->
+  <!-- Fonts (non-blocking) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
 
   <!-- Structured Data / JSON-LD for Google, ChatGPT, Gemini, Perplexity -->
   <script type="application/ld+json">
@@ -55,14 +57,67 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://reflectiq.ferrisintech.workers.dev/#organization",
+        "name": "FerrisTech Marcin Miłoszewski",
+        "alternateName": "FerrisTech",
+        "url": "https://reflectiq.ferrisintech.workers.dev/",
+        "email": "ferrisintech@gmail.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://reflectiq.ferrisintech.workers.dev/assets/icon-180.png",
+          "width": 180,
+          "height": 180
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ul. Szosa Chełmińska 169B lok. 49",
+          "addressLocality": "Toruń",
+          "postalCode": "87-100",
+          "addressCountry": "PL"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://reflectiq.ferrisintech.workers.dev/#website",
+        "url": "https://reflectiq.ferrisintech.workers.dev/",
+        "name": "ReflectIQ",
+        "description": "Personal sales performance tracker for iPhone — track calls, win rate, and on-device AI insights without touching your CRM.",
+        "publisher": {
+          "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://reflectiq.ferrisintech.workers.dev/#webpage",
+        "url": "https://reflectiq.ferrisintech.workers.dev/",
+        "name": "ReflectIQ — Personal Sales Performance Tracker | Not a CRM",
+        "description": "Track every sales call in 3s, measure your real win rate, and get on-device AI coaching on iPhone — without touching a CRM. 100% private & offline.",
+        "isPartOf": {
+          "@id": "https://reflectiq.ferrisintech.workers.dev/#website"
+        },
+        "about": {
+          "@id": "https://reflectiq.ferrisintech.workers.dev/#software"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://reflectiq.ferrisintech.workers.dev/assets/og-image.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "dateModified": "2026-12-14",
+        "inLanguage": "en-US"
+      },
+      {
         "@type": "SoftwareApplication",
         "@id": "https://reflectiq.ferrisintech.workers.dev/#software",
         "name": "ReflectIQ",
-        "headline": "Your Personal Sales Performance Tracker — Not Another CRM",
+        "headline": "Personal Sales Performance Tracker — Not Another CRM",
         "operatingSystem": "iOS 16.0 or later",
         "applicationCategory": "BusinessApplication",
         "description": "ReflectIQ is a personal sales performance tracker for iPhone. It helps individual sales reps and account executives log client conversations in seconds, measure win rates, and gain self-coaching insights with 100% on-device interaction data.",
-        "image": "https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png",
+        "image": "https://reflectiq.ferrisintech.workers.dev/assets/og-image.jpg",
         "screenshot": [
           "https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png",
           "https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.png",
@@ -80,8 +135,7 @@
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
           "seller": {
-            "@type": "Organization",
-            "name": "FerrisTech"
+            "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
           }
         },
         "aggregateRating": {
@@ -92,17 +146,7 @@
           "worstRating": "1"
         },
         "publisher": {
-          "@type": "Organization",
-          "name": "FerrisTech Marcin Miłoszewski",
-          "url": "https://reflectiq.ferrisintech.workers.dev/",
-          "email": "ferrisintech@gmail.com",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "ul. Szosa Chełmińska 169B lok. 49",
-            "addressLocality": "Toruń",
-            "postalCode": "87-100",
-            "addressCountry": "PL"
-          }
+          "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
         },
         "featureList": [
           "Rapid Interaction & Meeting Logging",
@@ -122,23 +166,23 @@
             "name": "What is ReflectIQ and who is it designed for?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ReflectIQ is a personal sales performance tracker designed for individual B2B sales reps and account executives. While your company's CRM is built for management reporting, ReflectIQ is your private tool to analyze your own conversations, understand why you win or lose, and improve your next deal."
+              "text": "ReflectIQ is your personal sales performance tracker. It is designed for individual B2B sales representatives and account executives who want to track their client conversations, measure true win rates, and gain actionable self-coaching insights without adding another bloated CRM."
             }
           },
           {
             "@type": "Question",
-            "name": "How is ReflectIQ different from traditional CRM systems like Salesforce or HubSpot?",
+            "name": "How is ReflectIQ different from traditional CRM systems like Salesforce?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Traditional CRMs serve enterprise managers and require filling dozens of fields for team oversight. ReflectIQ is built exclusively for the individual salesperson: it takes just a few taps to capture what matters, works completely offline, and stores your interaction data exclusively on your iPhone."
+              "text": "Enterprise CRMs are designed for managerial inspection and team activity reporting. ReflectIQ is built exclusively for the individual salesperson's personal performance: it takes just a few taps to log an interaction, operates 100% offline, and stores your interaction notes privately on your iPhone without exposing them to company admins."
             }
           },
           {
             "@type": "Question",
-            "name": "Is my client and sales data private and secure?",
+            "name": "Is my client and sales data secure and private?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Your interaction notes, client names, and deal details remain solely on your iPhone in a local database — never uploaded to a cloud. Subscription verification is handled securely by the Apple App Store and RevenueCat without accessing your client notes."
+              "text": "Yes. ReflectIQ is designed for privacy-sensitive sales professionals. Your client names, meeting notes, outcomes, and confidence ratings are stored exclusively on your device's local database. We operate zero cloud databases for your confidential interaction notes. In-app subscriptions and purchase verifications are processed securely by Apple and RevenueCat, strictly adhering to Apple's privacy guidelines."
             }
           },
           {
@@ -146,7 +190,7 @@
             "name": "How does the on-device AI coaching work?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ReflectIQ runs fast pattern analysis locally on your iPhone without sending your notes to external servers. It compares your interaction types, confidence levels, and deal outcomes to show which habits lead to closed deals."
+              "text": "ReflectIQ runs fast pattern analysis directly on your iPhone without sending your notes to external servers. It compares interaction channels, confidence levels, and closing outcomes to show which habits lead to won deals."
             }
           },
           {
@@ -159,10 +203,18 @@
           },
           {
             "@type": "Question",
-            "name": "Do I need an account or internet connection to use ReflectIQ?",
+            "name": "Do I need an account or constant internet connection?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No account or login is required. You can download the app and begin logging immediately. ReflectIQ is fully functional offline, making it ideal for travel, flights, and secure enterprise environments."
+              "text": "No. There is no account registration, no username, and no password to remember. ReflectIQ functions fully offline, allowing you to log interactions and inspect insights on flights, in basements, or in secure high-clearance environments."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export my performance reports?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can generate comprehensive PDF performance reports directly from the app. These reports include win rate trends, interaction summaries, and coaching highlights ready to print, save, or share with your mentor."
             }
           }
         ]
@@ -490,6 +542,15 @@
     }
     .showcase-item:nth-child(2):hover {
       transform: translateY(-42px);
+    }
+    .showcase-grid--flat {
+      margin-top: 40px;
+    }
+    .showcase-grid--flat .showcase-item:nth-child(2) {
+      transform: none;
+    }
+    .showcase-grid--flat .showcase-item:nth-child(2):hover {
+      transform: translateY(-6px);
     }
     .showcase-caption {
       padding: 16px 20px;
@@ -831,8 +892,61 @@
       line-height: 1.7;
     }
     .faq-item.active .faq-answer {
-      max-height: 250px;
+      max-height: 500px;
       padding-bottom: 24px;
+    }
+
+    /* ── Guides Hub Section ── */
+    .guides-section {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .guides-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .guide-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all var(--transition);
+    }
+    .guide-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-accent);
+      transform: translateY(-4px);
+    }
+    .guide-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+      margin-bottom: 10px;
+    }
+    .guide-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .guide-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+    .guide-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
     }
 
     /* ── Bottom CTA ── */
@@ -910,10 +1024,13 @@
       .showcase-item:nth-child(3) {
         display: none;
       }
+      .showcase-grid--flat .showcase-item:nth-child(3) {
+        display: block;
+      }
       .stats-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .features-grid {
+      .features-grid, .guides-grid {
         grid-template-columns: 1fr 1fr;
       }
       .personas-grid {
@@ -956,7 +1073,7 @@
       .stats-grid {
         grid-template-columns: 1fr;
       }
-      .features-grid {
+      .features-grid, .guides-grid {
         grid-template-columns: 1fr;
       }
       .section {
@@ -1043,7 +1160,7 @@
         font-size: 0.85rem;
         font-weight: 700;
         background: var(--gradient-brand);
-        color: #fff;
+        color: #111114;
         text-decoration: none;
         flex-shrink: 0;
         box-shadow: 0 2px 14px rgba(79, 110, 247, 0.4);
@@ -1074,7 +1191,7 @@
   <header class="top-nav" id="topNav">
     <div class="top-nav-inner">
       <a href="#" class="nav-logo" aria-label="ReflectIQ Home">
-        <img src="assets/app_icon.png" alt="ReflectIQ Logo" width="34" height="34">
+        <img src="assets/icon-64.png" alt="ReflectIQ Logo" width="34" height="34">
         <span>ReflectIQ</span>
       </a>
       <nav class="nav-links">
@@ -1094,39 +1211,39 @@
   <main>
     <!-- ── Hero ── -->
     <section class="hero" id="hero">
-      <div class="hero-content reveal">
+      <div class="hero-content">
         <div class="hero-badge">
-          Personal Sales Tracker &bull; iOS App
+          Personal Sales Performance Tracker &bull; iPhone App
         </div>
         <h1>
-          Know why you win deals.<br>
-          <span class="gradient-text">Without touching your CRM.</span>
+          Your Personal Sales Tracker.<br>
+          <span class="gradient-text">Know Why You Win Deals.</span>
         </h1>
         <p class="hero-subtitle">
-          Log any call or meeting in 3 seconds. Track your real win rate, spot which channels convert, and keep every client note privately on your iPhone.
+          Log any sales call or meeting in 3 seconds. Track your real win rate, spot which channels convert, and keep every client note privately on your iPhone — without touching your CRM.
         </p>
         <div class="hero-cta-group">
           <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Download ReflectIQ
           </a>
           <a href="#features" class="btn btn-ghost">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
             Explore Features
           </a>
         </div>
         <div class="hero-trust-badges">
           <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span>5.0 Rating (24 App Store Reviews)</span>
+          </div>
+          <div class="hero-trust-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             <span>100% On-Device Interaction Data</span>
           </div>
           <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-            <span>Fully Offline Architecture</span>
-          </div>
-          <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
-            <span>No Account or Sign-Up Needed</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            <span>Works Fully Offline &bull; No Sign-Up</span>
           </div>
         </div>
       </div>
@@ -1158,16 +1275,48 @@
     <div class="showcase reveal">
       <div class="showcase-grid">
         <figure class="showcase-item">
-          <img src="assets/01_win_rate.png" alt="ReflectIQ Sales Performance Dashboard showing real win rate and interaction trends" width="1206" height="2622" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="assets/01_win_rate.webp">
+            <img src="assets/01_win_rate.png" alt="ReflectIQ Sales Performance Dashboard showing real win rate and interaction trends" width="720" height="1565" loading="eager">
+          </picture>
           <figcaption class="showcase-caption">1. Know Your Real Sales Win Rate</figcaption>
         </figure>
         <figure class="showcase-item">
-          <img src="assets/04_ai_coach.png" alt="ReflectIQ On-Device AI Personal Sales Coach with behavioral suggestions" width="1206" height="2622" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="assets/04_ai_coach.webp">
+            <img src="assets/04_ai_coach.png" alt="ReflectIQ On-Device AI Personal Sales Coach with behavioral suggestions" width="720" height="1565" loading="eager">
+          </picture>
           <figcaption class="showcase-caption">2. Personal AI Sales Coach</figcaption>
         </figure>
         <figure class="showcase-item">
-          <img src="assets/02_log_call.png" alt="ReflectIQ rapid call logging flow in under 5 seconds without bloated forms" width="1206" height="2622" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="assets/02_log_call.webp">
+            <img src="assets/02_log_call.png" alt="ReflectIQ rapid call logging flow in under 5 seconds without bloated forms" width="720" height="1565" loading="eager">
+          </picture>
           <figcaption class="showcase-caption">3. Log Every Call in Seconds</figcaption>
+        </figure>
+      </div>
+      <div class="showcase-grid showcase-grid--flat">
+        <figure class="showcase-item">
+          <picture>
+            <source type="image/webp" srcset="assets/03_trends.webp">
+            <img src="assets/03_trends.png" alt="ReflectIQ Sales Performance Trends and Channel Conversion Analytics" width="720" height="1565" loading="lazy">
+          </picture>
+          <figcaption class="showcase-caption">4. Track Channel &amp; Confidence Trends</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <picture>
+            <source type="image/webp" srcset="assets/05_privacy.webp">
+            <img src="assets/05_privacy.png" alt="ReflectIQ 100% On-Device Client Data Privacy Architecture" width="720" height="1565" loading="lazy">
+          </picture>
+          <figcaption class="showcase-caption">5. 100% On-Device Client Privacy</figcaption>
+        </figure>
+        <figure class="showcase-item">
+          <picture>
+            <source type="image/webp" srcset="assets/06_pdf_report.webp">
+            <img src="assets/06_pdf_report.png" alt="ReflectIQ Executive Deal Performance PDF Report Export" width="720" height="1565" loading="lazy">
+          </picture>
+          <figcaption class="showcase-caption">6. Export Executive PDF Reports</figcaption>
         </figure>
       </div>
     </div>
@@ -1421,6 +1570,16 @@
           <!-- Q5 -->
           <div class="faq-item reveal">
             <button class="faq-question" type="button" aria-expanded="false">
+              <span>How fast is logging an interaction?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              <p>Logging takes less than 3 seconds. Choose the interaction type (call, meeting, email), tap the outcome (won, lost, next step), select your confidence score, and you are done. No mandatory endless forms or slow sync spinners.</p>
+            </div>
+          </div>
+          <!-- Q6 -->
+          <div class="faq-item reveal">
+            <button class="faq-question" type="button" aria-expanded="false">
               <span>Do I need an account or constant internet connection?</span>
               <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
             </button>
@@ -1428,7 +1587,7 @@
               <p>No. There is no account registration, no username, and no password to remember. ReflectIQ functions fully offline, allowing you to log interactions and inspect insights on flights, in basements, or in secure high-clearance environments.</p>
             </div>
           </div>
-          <!-- Q6 -->
+          <!-- Q7 -->
           <div class="faq-item reveal">
             <button class="faq-question" type="button" aria-expanded="false">
               <span>Can I export my performance reports?</span>
@@ -1438,6 +1597,43 @@
               <p>Yes. You can generate comprehensive PDF performance reports directly from the app. These reports include win rate trends, interaction summaries, and coaching highlights ready to print, save, or share with your mentor.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Sales Performance Guides (Internal Linking Hub) ── -->
+    <section class="section guides-section" id="guides">
+      <div class="section-inner">
+        <div class="section-header-center reveal">
+          <span class="section-label">Sales Playbooks &amp; Guides</span>
+          <h2 class="section-title">Deep Dives for High-Performing Reps</h2>
+          <p class="section-desc">Practical playbooks on replacing CRM friction, calculating real win rate, and protecting client confidentiality.</p>
+        </div>
+        <div class="guides-grid">
+          <a href="crm-alternative-for-sales-reps.html" class="guide-card reveal">
+            <div>
+              <span class="guide-tag">CRM Comparison</span>
+              <h3>Best CRM Alternative for Individual Sales Reps</h3>
+              <p>Why Salesforce and HubSpot serve VP forecasting — and how a 3-second personal sales tracker helps reps close more deals.</p>
+            </div>
+            <span class="guide-link">Read the CRM guide &rarr;</span>
+          </a>
+          <a href="how-to-track-sales-win-rate.html" class="guide-card reveal">
+            <div>
+              <span class="guide-tag">Analytics Guide</span>
+              <h3>How to Track Your Sales Win Rate Accurately</h3>
+              <p>The exact win rate formula, why blended pipeline averages mislead reps, and how channel &amp; confidence tracking works.</p>
+            </div>
+            <span class="guide-link">Read the win rate guide &rarr;</span>
+          </a>
+          <a href="private-offline-sales-notes.html" class="guide-card reveal">
+            <div>
+              <span class="guide-tag">Privacy Architecture</span>
+              <h3>Private, Offline Sales Notes &amp; On-Device AI</h3>
+              <p>Keep confidential deal notes off cloud servers with local iPhone storage, offline analytics, and executive PDF exports.</p>
+            </div>
+            <span class="guide-link">Read the privacy guide &rarr;</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1468,6 +1664,9 @@
         <a href="#features">Features</a>
         <a href="#comparison">Comparison</a>
         <a href="#faq">FAQ</a>
+        <a href="crm-alternative-for-sales-reps.html">CRM Alternative</a>
+        <a href="how-to-track-sales-win-rate.html">Win Rate Guide</a>
+        <a href="private-offline-sales-notes.html">Offline Privacy</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
         <a href="mailto:ferrisintech@gmail.com">Contact</a>
@@ -1478,7 +1677,7 @@
   <!-- ── Sticky Mobile CTA Bar ── -->
   <aside class="sticky-mobile-cta" id="stickyMobileCta" aria-label="Quick download ReflectIQ">
     <div class="sticky-app-info">
-      <img src="assets/app_icon.png" alt="ReflectIQ App Icon" class="sticky-app-icon" width="38" height="38">
+      <img src="assets/icon-64.png" alt="ReflectIQ App Icon" class="sticky-app-icon" width="38" height="38">
       <div class="sticky-text">
         <span class="sticky-title">ReflectIQ</span>
         <span class="sticky-sub">&#9733; 5.0 &bull; Private Sales Tracker</span>
