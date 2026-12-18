@@ -3,61 +3,73 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png</image:loc>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.webp</image:loc>
       <image:caption>ReflectIQ Personal Sales Win Rate Dashboard</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.png</image:loc>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.webp</image:loc>
       <image:caption>ReflectIQ Rapid Call Logging in Under 5 Seconds</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/03_trends.png</image:loc>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/03_trends.webp</image:loc>
       <image:caption>ReflectIQ Sales Performance Trends and Conversion Analytics</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/04_ai_coach.png</image:loc>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/04_ai_coach.webp</image:loc>
       <image:caption>ReflectIQ On-Device AI Personal Sales Coach</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/05_privacy.png</image:loc>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/05_privacy.webp</image:loc>
       <image:caption>ReflectIQ 100% On-Device Client Data Privacy</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/06_pdf_report.png</image:loc>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/06_pdf_report.webp</image:loc>
       <image:caption>ReflectIQ Executive Deal Performance PDF Report</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/crm-alternative-for-sales-reps.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.webp</image:loc>
+      <image:caption>ReflectIQ rapid call logging screen with outcome, confidence, and notes fields</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/how-to-track-sales-win-rate.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.webp</image:loc>
+      <image:caption>ReflectIQ sales performance dashboard showing a personal win rate and channel trends</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/private-offline-sales-notes.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://reflectiq.ferrisintech.workers.dev/assets/05_privacy.webp</image:loc>
+      <image:caption>ReflectIQ privacy screen illustrating on-device client data storage</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/privacy.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-09-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/terms.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-09-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

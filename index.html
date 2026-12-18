@@ -3,18 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    if ('IntersectionObserver' in window && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      document.documentElement.classList.add('js');
+    }
+  </script>
+
   <!-- Primary Meta Tags -->
   <title>ReflectIQ — Personal Sales Performance Tracker | Not a CRM</title>
   <meta name="title" content="ReflectIQ — Personal Sales Performance Tracker | Not a CRM">
-  <meta name="description" content="Track every sales call in 3s, measure your real win rate, and get on-device AI coaching on iPhone — without touching a CRM. 100% private & offline.">
+  <meta name="description" content="Track every sales call in 3s, measure your real win rate, and get on-device AI coaching on iPhone — without touching a CRM. 100% private &amp; offline.">
   <meta name="author" content="FerrisTech Marcin Miłoszewski">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="google-site-verification" content="MqwZayMK6gG_MyB8wTHc-k15M5WXE8DWz-zXA59IfbE" />
   <meta name="google-site-verification" content="k4D8aUBisnzIXsfL6-VHlipOGU4wSNQ0yolx6qjuRfw" />
   <meta name="theme-color" content="#111114">
+  <meta name="application-name" content="ReflectIQ">
   <link rel="canonical" href="https://reflectiq.ferrisintech.workers.dev/">
+  <link rel="alternate" hreflang="en" href="https://reflectiq.ferrisintech.workers.dev/">
+  <link rel="alternate" hreflang="x-default" href="https://reflectiq.ferrisintech.workers.dev/">
   <link rel="alternate" type="text/markdown" title="LLM Context Summary" href="https://reflectiq.ferrisintech.workers.dev/llms.txt">
+  <link rel="manifest" href="site.webmanifest">
   
   <!-- Apple Smart App Banner -->
   <meta name="apple-itunes-app" content="app-id=6803503736">
@@ -39,17 +49,17 @@
   <meta name="twitter:description" content="Track every sales conversation, measure your win rate, and improve your next deal — without adding another CRM. 100% on-device interaction data.">
   <meta name="twitter:image" content="https://reflectiq.ferrisintech.workers.dev/assets/og-image.jpg">
   <meta name="twitter:image:alt" content="ReflectIQ Personal Sales Performance Tracker for iPhone">
+  <meta name="twitter:site" content="@ferrisintech">
   <meta name="twitter:creator" content="@ferrisintech">
 
   <!-- Favicons -->
+  <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png">
 
-  <!-- Fonts (non-blocking) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <!-- Self-hosted Inter variable font (no third-party font requests) -->
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Structured Data / JSON-LD for Google, ChatGPT, Gemini, Perplexity -->
   <script type="application/ld+json">
@@ -63,6 +73,15 @@
         "alternateName": "FerrisTech",
         "url": "https://reflectiq.ferrisintech.workers.dev/",
         "email": "ferrisintech@gmail.com",
+        "sameAs": [
+          "https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "ferrisintech@gmail.com",
+          "contactType": "customer support",
+          "availableLanguage": "English"
+        },
         "logo": {
           "@type": "ImageObject",
           "url": "https://reflectiq.ferrisintech.workers.dev/assets/icon-180.png",
@@ -86,7 +105,7 @@
         "publisher": {
           "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
         },
-        "inLanguage": "en-US"
+        "inLanguage": "en"
       },
       {
         "@type": "WebPage",
@@ -106,31 +125,42 @@
           "width": 1200,
           "height": 630
         },
-        "dateModified": "2026-12-14",
-        "inLanguage": "en-US"
+        "dateModified": "2026-12-18",
+        "inLanguage": "en"
       },
       {
         "@type": "SoftwareApplication",
         "@id": "https://reflectiq.ferrisintech.workers.dev/#software",
         "name": "ReflectIQ",
+        "alternateName": "ReflectIQ: Sales Tracker",
         "headline": "Personal Sales Performance Tracker — Not Another CRM",
-        "operatingSystem": "iOS 16.0 or later",
+        "operatingSystem": "iOS 17.0 or later",
         "applicationCategory": "BusinessApplication",
-        "description": "ReflectIQ is a personal sales performance tracker for iPhone. It helps individual sales reps and account executives log client conversations in seconds, measure win rates, and gain self-coaching insights with 100% on-device interaction data.",
+        "applicationSubCategory": "Personal Sales Performance Tracker",
+        "softwareVersion": "1.0.6",
+        "contentRating": "4+",
+        "isAccessibleForFree": true,
+        "inLanguage": "en",
+        "description": "ReflectIQ is a personal sales performance tracker for iPhone, iPad, and iPod touch. It helps individual sales reps and account executives log client conversations in seconds, measure win rates, and gain self-coaching insights with 100% on-device interaction data.",
         "image": "https://reflectiq.ferrisintech.workers.dev/assets/og-image.jpg",
         "screenshot": [
-          "https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.png",
-          "https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.png",
-          "https://reflectiq.ferrisintech.workers.dev/assets/03_trends.png",
-          "https://reflectiq.ferrisintech.workers.dev/assets/04_ai_coach.png",
-          "https://reflectiq.ferrisintech.workers.dev/assets/05_privacy.png",
-          "https://reflectiq.ferrisintech.workers.dev/assets/06_pdf_report.png"
+          "https://reflectiq.ferrisintech.workers.dev/assets/01_win_rate.webp",
+          "https://reflectiq.ferrisintech.workers.dev/assets/02_log_call.webp",
+          "https://reflectiq.ferrisintech.workers.dev/assets/03_trends.webp",
+          "https://reflectiq.ferrisintech.workers.dev/assets/04_ai_coach.webp",
+          "https://reflectiq.ferrisintech.workers.dev/assets/05_privacy.webp",
+          "https://reflectiq.ferrisintech.workers.dev/assets/06_pdf_report.webp"
         ],
         "url": "https://reflectiq.ferrisintech.workers.dev/",
+        "sameAs": [
+          "https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736"
+        ],
         "downloadUrl": "https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736",
         "installUrl": "https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736",
+        "softwareRequirements": "Requires iOS 17.0 or later. Compatible with iPhone, iPad, and iPod touch.",
         "offers": {
           "@type": "Offer",
+          "url": "https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736",
           "price": "0.00",
           "priceCurrency": "USD",
           "availability": "https://schema.org/InStock",
@@ -138,16 +168,10 @@
             "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
           }
         },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "ratingCount": "24",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
         "publisher": {
           "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
         },
+        "dateModified": "2026-12-18",
         "featureList": [
           "Rapid Interaction & Meeting Logging",
           "On-Device AI Performance Insights",
@@ -160,6 +184,10 @@
       {
         "@type": "FAQPage",
         "@id": "https://reflectiq.ferrisintech.workers.dev/#faq",
+        "isPartOf": {
+          "@id": "https://reflectiq.ferrisintech.workers.dev/#webpage"
+        },
+        "inLanguage": "en",
         "mainEntity": [
           {
             "@type": "Question",
@@ -224,6 +252,23 @@
   </script>
 
   <style>
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: swap;
+      src: url('assets/fonts/inter-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+
     /* ── Design Tokens ── */
     :root {
       --bg-primary: #111114;
@@ -262,15 +307,30 @@
     }
     img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; border-radius: 4px; }
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -80px;
+      z-index: 1000;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      background: #ffffff;
+      color: #111114;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .skip-link:focus { top: 12px; }
+    section[id] { scroll-margin-top: 84px; }
 
-    /* ── Scroll-reveal Base ── */
-    .reveal {
+    /* ── Scroll-reveal Base (progressive enhancement; visible without JS) ── */
+    .js .reveal {
       opacity: 0;
       transform: translateY(28px);
       transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
                   transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .reveal.visible {
+    .js .reveal.visible {
       opacity: 1;
       transform: translateY(0);
     }
@@ -885,7 +945,8 @@
     .faq-answer {
       max-height: 0;
       overflow: hidden;
-      transition: max-height 0.35s ease, padding 0.35s ease;
+      visibility: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease, visibility 0.35s ease;
       padding: 0 28px;
       color: var(--text-secondary);
       font-size: 0.95rem;
@@ -894,6 +955,7 @@
     .faq-item.active .faq-answer {
       max-height: 500px;
       padding-bottom: 24px;
+      visibility: visible;
     }
 
     /* ── Guides Hub Section ── */
@@ -972,6 +1034,11 @@
       color: var(--text-secondary);
       margin-bottom: 36px;
     }
+    .bottom-cta .cta-meta {
+      margin: 20px 0 0;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
 
     /* ── Footer ── */
     footer {
@@ -1005,7 +1072,8 @@
     .footer-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      flex-wrap: wrap;
+      gap: 12px 28px;
     }
     .footer-links a {
       font-size: 0.88rem;
@@ -1085,6 +1153,16 @@
       .footer-inner {
         flex-direction: column;
         text-align: center;
+      }
+      .footer-links {
+        justify-content: center;
+        gap: 12px 20px;
+      }
+    }
+    @media (max-width: 768px) {
+      /* Leave room for the fixed mobile download bar at the end of the page. */
+      footer {
+        padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
       }
     }
 
@@ -1184,8 +1262,14 @@
       }
     }
   </style>
+  <noscript>
+    <style>
+      .faq-answer { max-height: none !important; padding-bottom: 24px !important; visibility: visible !important; }
+    </style>
+  </noscript>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- ── Navigation ── -->
   <header class="top-nav" id="topNav">
@@ -1201,14 +1285,14 @@
         <a href="#how-it-works">How It Works</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="nav-cta" data-track-location="nav">
+      <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_nav&amp;mt=8" target="_blank" rel="noopener" class="nav-cta" data-track-location="nav">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
         <span>Get the App</span>
       </a>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- ── Hero ── -->
     <section class="hero" id="hero">
       <div class="hero-content">
@@ -1223,7 +1307,7 @@
           Log any sales call or meeting in 3 seconds. Track your real win rate, spot which channels convert, and keep every client note privately on your iPhone — without touching your CRM.
         </p>
         <div class="hero-cta-group">
-          <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
+          <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_hero&amp;mt=8" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Download ReflectIQ
           </a>
@@ -1234,16 +1318,16 @@
         </div>
         <div class="hero-trust-badges">
           <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <span>5.0 Rating (24 App Store Reviews)</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>No Account or Sign-Up Required</span>
           </div>
           <div class="hero-trust-item">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span>100% On-Device Interaction Data</span>
+            <span>100% On-Device Client Notes</span>
           </div>
           <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-            <span>Works Fully Offline &bull; No Sign-Up</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
+            <span>Works Fully Offline &bull; iOS 17.0+</span>
           </div>
         </div>
       </div>
@@ -1265,8 +1349,8 @@
           <div class="stat-label">Accounts, logins, or cloud servers</div>
         </div>
         <div>
-          <div class="stat-number">iOS 16+</div>
-          <div class="stat-label">Native app, works fully offline</div>
+          <div class="stat-number">iOS 17+</div>
+          <div class="stat-label">Requires iOS 17.0 or later</div>
         </div>
       </div>
     </div>
@@ -1277,21 +1361,21 @@
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/01_win_rate.webp">
-            <img src="assets/01_win_rate.png" alt="ReflectIQ Sales Performance Dashboard showing real win rate and interaction trends" width="720" height="1565" loading="eager">
+            <img src="assets/01_win_rate.png" alt="ReflectIQ Sales Performance Dashboard showing real win rate and interaction trends" width="720" height="1566" loading="eager" fetchpriority="high" decoding="async">
           </picture>
           <figcaption class="showcase-caption">1. Know Your Real Sales Win Rate</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/04_ai_coach.webp">
-            <img src="assets/04_ai_coach.png" alt="ReflectIQ On-Device AI Personal Sales Coach with behavioral suggestions" width="720" height="1565" loading="eager">
+            <img src="assets/04_ai_coach.png" alt="ReflectIQ On-Device AI Personal Sales Coach with behavioral suggestions" width="720" height="1566" loading="eager">
           </picture>
           <figcaption class="showcase-caption">2. Personal AI Sales Coach</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/02_log_call.webp">
-            <img src="assets/02_log_call.png" alt="ReflectIQ rapid call logging flow in under 5 seconds without bloated forms" width="720" height="1565" loading="eager">
+            <img src="assets/02_log_call.png" alt="ReflectIQ rapid call logging flow in under 5 seconds without bloated forms" width="720" height="1566" loading="eager">
           </picture>
           <figcaption class="showcase-caption">3. Log Every Call in Seconds</figcaption>
         </figure>
@@ -1300,21 +1384,21 @@
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/03_trends.webp">
-            <img src="assets/03_trends.png" alt="ReflectIQ Sales Performance Trends and Channel Conversion Analytics" width="720" height="1565" loading="lazy">
+            <img decoding="async" src="assets/03_trends.png" alt="ReflectIQ Sales Performance Trends and Channel Conversion Analytics" width="720" height="1566" loading="lazy">
           </picture>
           <figcaption class="showcase-caption">4. Track Channel &amp; Confidence Trends</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/05_privacy.webp">
-            <img src="assets/05_privacy.png" alt="ReflectIQ 100% On-Device Client Data Privacy Architecture" width="720" height="1565" loading="lazy">
+            <img decoding="async" src="assets/05_privacy.png" alt="ReflectIQ 100% On-Device Client Data Privacy Architecture" width="720" height="1566" loading="lazy">
           </picture>
           <figcaption class="showcase-caption">5. 100% On-Device Client Privacy</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/06_pdf_report.webp">
-            <img src="assets/06_pdf_report.png" alt="ReflectIQ Executive Deal Performance PDF Report Export" width="720" height="1565" loading="lazy">
+            <img decoding="async" src="assets/06_pdf_report.png" alt="ReflectIQ Executive Deal Performance PDF Report Export" width="720" height="1566" loading="lazy">
           </picture>
           <figcaption class="showcase-caption">6. Export Executive PDF Reports</figcaption>
         </figure>
@@ -1610,7 +1694,7 @@
           <p class="section-desc">Practical playbooks on replacing CRM friction, calculating real win rate, and protecting client confidentiality.</p>
         </div>
         <div class="guides-grid">
-          <a href="crm-alternative-for-sales-reps.html" class="guide-card reveal">
+          <a href="crm-alternative-for-sales-reps.html" class="guide-card reveal" data-track-guide="crm_alternative">
             <div>
               <span class="guide-tag">CRM Comparison</span>
               <h3>Best CRM Alternative for Individual Sales Reps</h3>
@@ -1618,7 +1702,7 @@
             </div>
             <span class="guide-link">Read the CRM guide &rarr;</span>
           </a>
-          <a href="how-to-track-sales-win-rate.html" class="guide-card reveal">
+          <a href="how-to-track-sales-win-rate.html" class="guide-card reveal" data-track-guide="win_rate">
             <div>
               <span class="guide-tag">Analytics Guide</span>
               <h3>How to Track Your Sales Win Rate Accurately</h3>
@@ -1626,7 +1710,7 @@
             </div>
             <span class="guide-link">Read the win rate guide &rarr;</span>
           </a>
-          <a href="private-offline-sales-notes.html" class="guide-card reveal">
+          <a href="private-offline-sales-notes.html" class="guide-card reveal" data-track-guide="offline_privacy">
             <div>
               <span class="guide-tag">Privacy Architecture</span>
               <h3>Private, Offline Sales Notes &amp; On-Device AI</h3>
@@ -1644,11 +1728,12 @@
         <h2>Start Tracking Your Real Win Rate</h2>
         <p>Download ReflectIQ for iPhone — log your first call in 3 seconds with zero account setup.</p>
         <div class="hero-cta-group">
-          <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="bottom_cta">
+          <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_bottom_cta&amp;mt=8" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="bottom_cta">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Download ReflectIQ for iOS
           </a>
         </div>
+        <p class="cta-meta">By FerrisTech Marcin Miłoszewski &bull; Last updated December 18, 2026 &bull; Requires iOS 17.0 or later</p>
       </div>
     </section>
   </main>
@@ -1658,7 +1743,7 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="footer-title">ReflectIQ &bull; FerrisTech</div>
-        <div class="footer-subtitle">&copy; 2026 FerrisTech Marcin Miłoszewski. All rights reserved. NIP: 8792422300</div>
+        <div class="footer-subtitle">&copy; 2026 FerrisTech Marcin Miłoszewski. All rights reserved. NIP: 8792422300 &bull; Last updated December 18, 2026</div>
       </div>
       <div class="footer-links">
         <a href="#features">Features</a>
@@ -1680,153 +1765,18 @@
       <img src="assets/icon-64.png" alt="ReflectIQ App Icon" class="sticky-app-icon" width="38" height="38">
       <div class="sticky-text">
         <span class="sticky-title">ReflectIQ</span>
-        <span class="sticky-sub">&#9733; 5.0 &bull; Private Sales Tracker</span>
+        <span class="sticky-sub">Private &amp; Offline &bull; iOS 17+</span>
       </div>
     </div>
-    <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736" target="_blank" rel="noopener" class="sticky-btn" data-track-location="sticky_bar">
+    <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_sticky_bar&amp;mt=8" target="_blank" rel="noopener" class="sticky-btn" data-track-location="sticky_bar">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
       <span>Get App</span>
     </a>
     <button type="button" class="sticky-close" id="stickyCloseBtn" aria-label="Dismiss quick download bar">&times;</button>
   </aside>
 
-  <!-- ── Interactive JavaScript ── -->
-  <script>
-    // Scroll reveal observer
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
-
-    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-
-    // Nav background on scroll
-    const nav = document.getElementById('topNav');
-    const stickyCta = document.getElementById('stickyMobileCta');
-    const stickyCloseBtn = document.getElementById('stickyCloseBtn');
-    let isStickyDismissed = false;
-
-    try {
-      isStickyDismissed = sessionStorage.getItem('reflectiq_sticky_dismissed') === 'true';
-    } catch (_) {}
-
-    const onScroll = () => {
-      const scrollY = window.scrollY || window.pageYOffset;
-      nav.classList.toggle('scrolled', scrollY > 30);
-
-      // Sticky mobile bar toggle: show after scrolling past 320px unless user dismissed it
-      if (stickyCta && !isStickyDismissed) {
-        stickyCta.classList.toggle('visible', scrollY > 320);
-      }
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-
-    if (stickyCloseBtn && stickyCta) {
-      stickyCloseBtn.addEventListener('click', () => {
-        stickyCta.classList.remove('visible');
-        isStickyDismissed = true;
-        try {
-          sessionStorage.setItem('reflectiq_sticky_dismissed', 'true');
-        } catch (_) {}
-      });
-    }
-
-    // Smooth scroll for internal links
-    document.querySelectorAll('a[href^="#"]').forEach((link) => {
-      link.addEventListener('click', (e) => {
-        const targetId = link.getAttribute('href');
-        if (targetId && targetId !== '#') {
-          const target = document.querySelector(targetId);
-          if (target) {
-            e.preventDefault();
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        }
-      });
-    });
-
-    // FAQ Accordion
-    document.querySelectorAll('.faq-question').forEach((button) => {
-      button.addEventListener('click', () => {
-        const item = button.closest('.faq-item');
-        const isOpen = item.classList.contains('active');
-        
-        // Close other items
-        document.querySelectorAll('.faq-item').forEach((other) => {
-          if (other !== item) {
-            other.classList.remove('active');
-            other.querySelector('.faq-question')?.setAttribute('aria-expanded', 'false');
-          }
-        });
-
-        // Toggle current item
-        if (isOpen) {
-          item.classList.remove('active');
-          button.setAttribute('aria-expanded', 'false');
-        } else {
-          item.classList.add('active');
-          button.setAttribute('aria-expanded', 'true');
-        }
-      });
-    });
-
-    // ── App Store Click Event Tracking ──
-    function trackAppStoreClick(location) {
-      const timestamp = new Date().toISOString();
-
-      // 1. Local fallback counters (Zero setup needed, accessible via DevTools console)
-      try {
-        const totalKey = 'reflectiq_app_store_clicks';
-        const breakdownKey = 'reflectiq_app_store_breakdown';
-        const total = parseInt(localStorage.getItem(totalKey) || '0', 10) + 1;
-        localStorage.setItem(totalKey, total.toString());
-        localStorage.setItem('reflectiq_last_download_click', timestamp);
-
-        const breakdown = JSON.parse(localStorage.getItem(breakdownKey) || '{}');
-        breakdown[location] = (breakdown[location] || 0) + 1;
-        localStorage.setItem(breakdownKey, JSON.stringify(breakdown));
-
-        console.info(`[ReflectIQ Analytics] App Store Click tracked from: "${location}" (Total clicks: ${total})`);
-      } catch (_) {}
-
-      // 2. Google Analytics (gtag.js)
-      if (typeof window.gtag === 'function') {
-        window.gtag('event', 'download_click', {
-          event_category: 'engagement',
-          event_label: location,
-          button_location: location,
-          outbound_url: 'https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736'
-        });
-      }
-
-      // 3. Plausible Analytics
-      if (typeof window.plausible === 'function') {
-        window.plausible('DownloadClick', { props: { location: location } });
-      }
-
-      // 4. Google Tag Manager / dataLayer
-      if (Array.isArray(window.dataLayer)) {
-        window.dataLayer.push({
-          event: 'app_store_download_click',
-          buttonLocation: location,
-          timestamp: timestamp
-        });
-      }
-    }
-
-    // Attach listener to all App Store download buttons
-    document.querySelectorAll('a[href*="apps.apple.com"]').forEach((link) => {
-      link.addEventListener('click', () => {
-        const location = link.getAttribute('data-track-location') || 'unknown';
-        trackAppStoreClick(location);
-      });
-    });
-  </script>
+  <!-- ── Interactive JavaScript (shared, deferred) ── -->
+  <script src="assets/site.js" defer></script>
 
 </body>
 </html>

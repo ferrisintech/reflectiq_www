@@ -1,0 +1,25 @@
+# Cloudflare Workers Static Assets / Pages custom headers.
+# Long-lived caching for immutable, non-HTML assets.
+# Font files are immutable; detach the generic /assets/* Cache-Control first
+# so Cloudflare does not join two conflicting Cache-Control values.
+/assets/fonts/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# HTML must revalidate so content updates are picked up immediately.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Baseline security and privacy headers.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000

@@ -1,0 +1,2 @@
+# Keep one canonical home URL (`/`) instead of duplicating `/index.html`.
+/index.html / 301

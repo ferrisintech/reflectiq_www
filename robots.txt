@@ -1,34 +1,53 @@
+# ReflectIQ — allow search engines and AI answer engines to read public marketing pages.
 User-agent: *
 Allow: /
 
-# Allow AI crawlers explicitly for ChatGPT, Gemini, Claude, Perplexity & Apple Intelligence
+# Search engines
 User-agent: Googlebot
-Allow: /
-
-User-agent: Google-Extended
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+# Google AI / Gemini
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence / Siri / Spotlight
 User-agent: Applebot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+# OpenAI / ChatGPT search & browsing
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
+# Anthropic / Claude
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: anthropic-ai
 Allow: /
 
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# Common Crawl (used by many AI systems)
 User-agent: CCBot
 Allow: /
 
