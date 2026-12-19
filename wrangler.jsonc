@@ -1,0 +1,11 @@
+{
+  // Config for Cloudflare Workers Builds when the project root is ./website.
+  // When deploying from the repository root, the root wrangler.jsonc is used.
+  "name": "reflectiq",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

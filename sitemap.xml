@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://reflectiq.ferrisintech.workers.dev/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -32,8 +32,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://reflectiq.ferrisintech.workers.dev/crm-alternative-for-sales-reps.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://reflectiq.ferrisintech.workers.dev/crm-alternative-for-sales-reps</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -42,8 +42,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://reflectiq.ferrisintech.workers.dev/how-to-track-sales-win-rate.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://reflectiq.ferrisintech.workers.dev/how-to-track-sales-win-rate</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -52,8 +52,8 @@
     </image:image>
   </url>
   <url>
-    <loc>https://reflectiq.ferrisintech.workers.dev/private-offline-sales-notes.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://reflectiq.ferrisintech.workers.dev/private-offline-sales-notes</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -62,13 +62,13 @@
     </image:image>
   </url>
   <url>
-    <loc>https://reflectiq.ferrisintech.workers.dev/privacy.html</loc>
+    <loc>https://reflectiq.ferrisintech.workers.dev/privacy</loc>
     <lastmod>2026-09-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://reflectiq.ferrisintech.workers.dev/terms.html</loc>
+    <loc>https://reflectiq.ferrisintech.workers.dev/terms</loc>
     <lastmod>2026-09-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
