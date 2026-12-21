@@ -125,7 +125,7 @@
           "width": 1200,
           "height": 630
         },
-        "dateModified": "2026-12-19",
+        "dateModified": "2026-12-21",
         "inLanguage": "en"
       },
       {
@@ -171,7 +171,7 @@
         "publisher": {
           "@id": "https://reflectiq.ferrisintech.workers.dev/#organization"
         },
-        "dateModified": "2026-12-19",
+        "dateModified": "2026-12-21",
         "featureList": [
           "Rapid Interaction & Meeting Logging",
           "On-Device AI Performance Insights",
@@ -404,14 +404,14 @@
       border-color: rgba(255, 255, 255, 0.2);
     }
 
-    /* ── Hero ── */
+    /* ── Hero (Split 5-Second Proof Layout) ── */
     .hero {
       position: relative;
-      min-height: 92vh;
+      min-height: 86vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 130px 24px 70px;
+      padding: 112px 24px 72px;
       overflow: hidden;
     }
     .hero::before {
@@ -421,27 +421,19 @@
       background: var(--gradient-hero);
       pointer-events: none;
     }
-    .hero-orb {
-      position: absolute;
-      width: 650px;
-      height: 650px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(79, 110, 247, 0.09) 0%, transparent 70%);
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      animation: orb-pulse 8s ease-in-out infinite;
-      pointer-events: none;
-    }
-    @keyframes orb-pulse {
-      0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
-      50% { transform: translate(-50%, -50%) scale(1.15); opacity: 1; }
-    }
-    .hero-content {
+    .hero-inner {
       position: relative;
       z-index: 1;
-      text-align: center;
-      max-width: 800px;
+      max-width: var(--max-width);
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-content {
+      text-align: left;
+      max-width: 620px;
     }
     .hero-badge {
       display: inline-flex;
@@ -456,14 +448,14 @@
       color: var(--text-secondary);
       letter-spacing: 0.05em;
       text-transform: uppercase;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .hero h1 {
-      font-size: clamp(2.5rem, 5.5vw, 4rem);
+      font-size: clamp(2.35rem, 4.8vw, 3.65rem);
       font-weight: 800;
-      line-height: 1.1;
+      line-height: 1.08;
       letter-spacing: -0.035em;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
     .hero h1 .gradient-text {
       background: var(--gradient-brand);
@@ -472,28 +464,56 @@
       background-clip: text;
     }
     .hero-subtitle {
-      font-size: 1.2rem;
+      font-size: 1.1rem;
       color: var(--text-secondary);
-      max-width: 620px;
-      margin: 0 auto 36px;
-      line-height: 1.7;
+      max-width: 560px;
+      margin: 0 0 30px;
+      line-height: 1.68;
     }
     .hero-cta-group {
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 16px;
+      justify-content: flex-start;
+      gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 40px;
+      margin-bottom: 26px;
+    }
+    .bottom-cta .hero-cta-group {
+      justify-content: center;
     }
     .hero-trust-badges {
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 24px;
+      justify-content: flex-start;
+      gap: 18px 22px;
       flex-wrap: wrap;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
+    }
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-phone-card {
+      width: 100%;
+      max-width: 310px;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid rgba(192, 193, 255, 0.22);
+      background: var(--bg-card);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.6), 0 0 70px rgba(128, 131, 255, 0.14);
+      transform: translateY(0);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .hero-phone-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 34px 90px rgba(0, 0, 0, 0.65), 0 0 90px rgba(128, 131, 255, 0.2);
+    }
+    .hero-phone-card img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
     .hero-trust-item {
       display: inline-flex;
@@ -657,6 +677,361 @@
     }
     .section-header-center .section-desc {
       margin: 0 auto;
+    }
+
+    /* ── Interactive 5-Second Demo Section ── */
+    .demo-section {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .demo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .demo-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: var(--shadow-lg);
+    }
+    .demo-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 14px;
+    }
+    .demo-panel-title {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .demo-pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 10px;
+      border-radius: 100px;
+      background: rgba(34, 197, 94, 0.14);
+      color: var(--accent-green);
+      border: 1px solid rgba(34, 197, 94, 0.25);
+    }
+    .demo-field-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .demo-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.94rem;
+      transition: border-color var(--transition);
+    }
+    .demo-input:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
+    }
+    .demo-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .demo-chip {
+      padding: 8px 14px;
+      border-radius: 100px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .demo-chip:hover {
+      border-color: rgba(192, 193, 255, 0.35);
+      color: var(--text-primary);
+    }
+    .demo-chip.active {
+      background: rgba(128, 131, 255, 0.2);
+      border-color: var(--accent-cyan);
+      color: #ffffff;
+    }
+    .demo-chip[data-outcome="won"].active {
+      background: rgba(34, 197, 94, 0.18);
+      border-color: var(--accent-green);
+      color: #86efac;
+    }
+    .demo-chip[data-outcome="lost"].active {
+      background: rgba(239, 68, 68, 0.18);
+      border-color: #f87171;
+      color: #fca5a5;
+    }
+    .demo-range-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .demo-range {
+      flex: 1;
+      accent-color: var(--accent-blue);
+      cursor: pointer;
+    }
+    .demo-range-value {
+      min-width: 48px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--accent-cyan);
+      background: rgba(192, 193, 255, 0.1);
+      border: 1px solid rgba(192, 193, 255, 0.2);
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+    .demo-submit-btn {
+      margin-top: auto;
+      width: 100%;
+      justify-content: center;
+      background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(99, 102, 241, 0.3);
+    }
+    .demo-submit-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px rgba(99, 102, 241, 0.42);
+    }
+    .demo-metric-hero {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .demo-metric-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .demo-win-rate {
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      background: var(--gradient-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .demo-sub-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .demo-mini-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .demo-mini-value {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .demo-insight-box {
+      background: rgba(128, 131, 255, 0.08);
+      border: 1px solid var(--border-accent);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .demo-insight-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .demo-insight-text {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .demo-log-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 165px;
+      overflow-y: auto;
+    }
+    .demo-log-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.82rem;
+    }
+    .demo-log-meta {
+      color: var(--text-muted);
+      font-size: 0.76rem;
+    }
+    .demo-outcome-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 100px;
+      white-space: nowrap;
+    }
+    .demo-outcome-tag.won { background: rgba(34, 197, 94, 0.16); color: #86efac; }
+    .demo-outcome-tag.lost { background: rgba(239, 68, 68, 0.16); color: #fca5a5; }
+    .demo-outcome-tag.no-response { background: rgba(161, 161, 170, 0.16); color: #d4d4d8; }
+    .demo-outcome-tag.scheduled { background: rgba(192, 193, 255, 0.16); color: var(--accent-cyan); }
+    .demo-reset-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: color var(--transition);
+    }
+    .demo-reset-btn:hover { color: var(--text-primary); }
+    .demo-footnote {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+    .demo-footnote a {
+      color: var(--accent-cyan);
+      font-weight: 600;
+    }
+
+    /* ── Pricing Transparency Section ── */
+    .pricing-section {
+      background: var(--bg-primary);
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pricing-card.featured {
+      border-color: var(--border-accent);
+      background: linear-gradient(180deg, rgba(128, 131, 255, 0.08) 0%, var(--bg-card) 100%);
+    }
+    .pricing-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+    }
+    .pricing-card h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .pricing-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .pricing-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+    .pricing-list li::before {
+      content: '✓ ';
+      color: var(--accent-green);
+      font-weight: 700;
+    }
+    .pricing-note {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ── Secondary Desktop / Android Helper Row ── */
+    .alt-channel-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px 20px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+    .alt-link-btn {
+      background: none;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .alt-link-btn:hover {
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
     }
 
     /* ── Features Grid ── */
@@ -1086,6 +1461,27 @@
 
     /* ── Responsive ── */
     @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+      }
+      .hero-content {
+        text-align: center;
+        margin: 0 auto;
+      }
+      .hero-subtitle {
+        margin: 0 auto 28px;
+      }
+      .hero-cta-group, .hero-trust-badges {
+        justify-content: center;
+      }
+      .hero-phone-card {
+        max-width: 280px;
+      }
+      .demo-grid, .pricing-grid {
+        grid-template-columns: 1fr;
+      }
       .showcase-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1279,10 +1675,10 @@
         <span>ReflectIQ</span>
       </a>
       <nav class="nav-links">
+        <a href="#demo">Live Demo</a>
         <a href="#features">Features</a>
         <a href="#comparison">Comparison</a>
-        <a href="#use-cases">Who It's For</a>
-        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_nav&amp;mt=8" target="_blank" rel="noopener" class="nav-cta" data-track-location="nav">
@@ -1293,41 +1689,51 @@
   </header>
 
   <main id="main-content">
-    <!-- ── Hero ── -->
+    <!-- ── Hero (5-Second Proof Above the Fold) ── -->
     <section class="hero" id="hero">
-      <div class="hero-content">
-        <div class="hero-badge">
-          Personal Sales Performance Tracker &bull; iPhone App
-        </div>
-        <h1>
-          Your Personal Sales Tracker.<br>
-          <span class="gradient-text">Know Why You Win Deals.</span>
-        </h1>
-        <p class="hero-subtitle">
-          Log any sales call or meeting in 3 seconds. Track your real win rate, spot which channels convert, and keep every client note privately on your iPhone — without touching your CRM.
-        </p>
-        <div class="hero-cta-group">
-          <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_hero&amp;mt=8" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            Download ReflectIQ
-          </a>
-          <a href="#features" class="btn btn-ghost">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-            Explore Features
-          </a>
-        </div>
-        <div class="hero-trust-badges">
-          <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
-            <span>No Account or Sign-Up Required</span>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            For B2B Sales Reps &amp; Account Executives &bull; iPhone App
           </div>
-          <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span>100% On-Device Client Notes</span>
+          <h1>
+            Log Every Call in 5 Seconds.<br>
+            <span class="gradient-text">See What Actually Closes.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Your company CRM reports to your VP. ReflectIQ is your private iPhone sales tracker: tap the outcome after every call, see your real win rate by channel, and keep every client note 100% offline.
+          </p>
+          <div class="hero-cta-group">
+            <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_hero&amp;mt=8" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              Download Free on iOS
+            </a>
+            <a href="#demo" class="btn btn-ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Try 5-Sec Demo
+            </a>
           </div>
-          <div class="hero-trust-item">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
-            <span>Works Fully Offline &bull; iOS 17.0+</span>
+          <div class="hero-trust-badges">
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>No Account Required</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>100% On-Device Notes</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
+              <span>Works Offline &bull; iOS 17.0+</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-phone-card">
+            <picture>
+              <source type="image/webp" srcset="assets/01_win_rate.webp">
+              <img src="assets/01_win_rate.png" alt="ReflectIQ iPhone dashboard showing real win rate, confidence trend, and on-device insight" width="720" height="1566" loading="eager" fetchpriority="high" decoding="async">
+            </picture>
           </div>
         </div>
       </div>
@@ -1337,7 +1743,7 @@
     <div class="stats-section reveal">
       <div class="stats-grid">
         <div>
-          <div class="stat-number">~3 sec</div>
+          <div class="stat-number">&lt; 5 sec</div>
           <div class="stat-label">To log a call, meeting, or email</div>
         </div>
         <div>
@@ -1350,10 +1756,100 @@
         </div>
         <div>
           <div class="stat-number">iOS 17+</div>
-          <div class="stat-label">Requires iOS 17.0 or later</div>
+          <div class="stat-label">iPhone, iPad &amp; offline ready</div>
         </div>
       </div>
     </div>
+
+    <!-- ── Interactive 5-Second Demo (Show, Don't Tell) ── -->
+    <section class="section demo-section" id="demo">
+      <div class="section-inner">
+        <div class="section-header-center reveal">
+          <span class="section-label">Try It Right Now &bull; No Sign-Up</span>
+          <h2 class="section-title">Experience the 5-second workflow</h2>
+          <p class="section-desc">Tap a channel, pick the outcome, and see your win rate and on-device insight update instantly. Pre-loaded with 3 sample calls so you can see how ReflectIQ works before downloading.</p>
+        </div>
+        <div class="demo-grid reveal">
+          <div class="demo-panel" aria-label="Interactive call logger preview">
+            <div class="demo-panel-header">
+              <span class="demo-panel-title">New Interaction</span>
+              <span class="demo-pill-badge">Local Preview</span>
+            </div>
+            <div>
+              <label class="demo-field-label" for="demoClientInput">Client or Deal Tag (Optional)</label>
+              <input class="demo-input" id="demoClientInput" type="text" placeholder="e.g. Acme Corp" maxlength="32">
+            </div>
+            <div>
+              <span class="demo-field-label">Meeting Type</span>
+              <div class="demo-chips" id="demoTypeChips">
+                <button type="button" class="demo-chip active" data-type="Call">Call</button>
+                <button type="button" class="demo-chip" data-type="Meeting">Meeting</button>
+                <button type="button" class="demo-chip" data-type="Email">Email</button>
+                <button type="button" class="demo-chip" data-type="Video Call">Video Call</button>
+                <button type="button" class="demo-chip" data-type="Demo">Demo</button>
+                <button type="button" class="demo-chip" data-type="Follow Up">Follow Up</button>
+              </div>
+            </div>
+            <div>
+              <span class="demo-field-label">Outcome</span>
+              <div class="demo-chips" id="demoOutcomeChips">
+                <button type="button" class="demo-chip active" data-outcome="won">Won</button>
+                <button type="button" class="demo-chip" data-outcome="lost">Lost</button>
+                <button type="button" class="demo-chip" data-outcome="no-response">No Response</button>
+                <button type="button" class="demo-chip" data-outcome="scheduled">Scheduled</button>
+              </div>
+            </div>
+            <div>
+              <label class="demo-field-label" for="demoConfidenceRange">Your Confidence Score</label>
+              <div class="demo-range-row">
+                <input class="demo-range" id="demoConfidenceRange" type="range" min="1" max="10" value="8">
+                <span class="demo-range-value" id="demoConfidenceValue">8 / 10</span>
+              </div>
+            </div>
+            <button type="button" class="btn demo-submit-btn" id="demoLogBtn">Log Interaction &rarr;</button>
+          </div>
+
+          <div class="demo-panel" aria-live="polite">
+            <div class="demo-panel-header">
+              <span class="demo-panel-title">Your Live Dashboard</span>
+              <button type="button" class="demo-reset-btn" id="demoResetBtn">Reset sample</button>
+            </div>
+            <div class="demo-metric-hero">
+              <div>
+                <div class="demo-metric-label">Real Win Rate (Won / Decided)</div>
+                <div class="demo-win-rate" id="demoWinRate">67%</div>
+              </div>
+              <div style="text-align:right;">
+                <div class="demo-metric-label">Decided Deals</div>
+                <div id="demoDecidedCount" style="font-size:1.15rem;font-weight:700;color:var(--text-primary);">2 of 3 won</div>
+              </div>
+            </div>
+            <div class="demo-sub-metrics">
+              <div class="demo-mini-card">
+                <div class="demo-metric-label">Best Channel</div>
+                <div class="demo-mini-value" id="demoBestChannel">Call</div>
+              </div>
+              <div class="demo-mini-card">
+                <div class="demo-metric-label">Avg Confidence</div>
+                <div class="demo-mini-value" id="demoAvgConfidence">7.3</div>
+              </div>
+            </div>
+            <div class="demo-insight-box">
+              <div class="demo-insight-title">
+                <span>On-Device Insight</span>
+                <span class="demo-pill-badge">Offline</span>
+              </div>
+              <div class="demo-insight-text" id="demoInsightText">Calls are converting best so far. Log another outcome to see how your channel win rate and confidence trend shift.</div>
+            </div>
+            <div class="demo-log-list" id="demoLogList"></div>
+          </div>
+        </div>
+        <p class="demo-footnote">
+          This interactive preview runs 100% locally in your browser — nothing is uploaded.
+          <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_demo&amp;mt=8" target="_blank" rel="noopener" data-track-location="demo_cta">Save real calls &amp; export PDFs on iPhone &rarr;</a>
+        </p>
+      </div>
+    </section>
 
     <!-- ── App Screenshots Showcase ── -->
     <div class="showcase reveal">
@@ -1498,8 +1994,8 @@
                 <td><span class="comparison-badge-neutral">&sim; Cloud Drive (Google / Microsoft)</span></td>
               </tr>
               <tr>
-                <td><strong>AI Coaching &amp; Patterns</strong></td>
-                <td class="highlight-col"><span class="comparison-badge-yes">&check; Local Neural AI Insights</span></td>
+                <td><strong>Pattern &amp; Self-Coaching</strong></td>
+                <td class="highlight-col"><span class="comparison-badge-yes">&check; On-device win-rate &amp; pattern insights</span></td>
                 <td><span class="comparison-badge-neutral">&sim; Paid add-on ($$$) for management</span></td>
                 <td><span class="comparison-badge-no">&#10005; None</span></td>
               </tr>
@@ -1561,8 +2057,8 @@
         <div class="steps-row">
           <div class="step reveal">
             <div class="step-number">1</div>
-            <h3>Log in 3 Seconds</h3>
-            <p>Right after a call, meeting, or email: pick the channel, tap the outcome (won, lost, pending), and rate your confidence.</p>
+            <h3>Log in Under 5 Seconds</h3>
+            <p>Right after a call, meeting, or email: pick the channel, tap the outcome (won, lost, no response, scheduled), and rate your confidence.</p>
           </div>
           <div class="step reveal">
             <div class="step-number">2</div>
@@ -1599,6 +2095,50 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ── Transparent Pricing Section ── -->
+    <section class="section pricing-section" id="pricing">
+      <div class="section-inner">
+        <div class="section-header-center reveal">
+          <span class="section-label">Simple, Transparent Pricing</span>
+          <h2 class="section-title">Start free. Upgrade only if it helps you close.</h2>
+          <p class="section-desc">No account wall, no credit card needed to download, and no hidden auto-renewal traps. Managed directly through your Apple ID.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <span class="pricing-tag">Start Here</span>
+            <h3>Free Download</h3>
+            <p>Download ReflectIQ from the App Store and test the rapid logging workflow with zero sign-up.</p>
+            <ul class="pricing-list">
+              <li>Instant start — no account needed</li>
+              <li>Log calls, meetings, emails &amp; demos</li>
+              <li>100% local &amp; offline database</li>
+            </ul>
+          </article>
+          <article class="pricing-card featured reveal">
+            <span class="pricing-tag">Flexible Plans</span>
+            <h3>Monthly or Yearly Pro</h3>
+            <p>Unlock full analytics, on-device insights, and executive PDF exports. Cancel anytime in Apple Settings.</p>
+            <ul class="pricing-list">
+              <li>Yearly plan saves vs. monthly billing</li>
+              <li>Channel win-rate &amp; confidence trends</li>
+              <li>On-device coaching &amp; PDF reports</li>
+            </ul>
+          </article>
+          <article class="pricing-card reveal">
+            <span class="pricing-tag">One-Time Option</span>
+            <h3>Lifetime Access</h3>
+            <p>Prefer not to add another subscription? Unlock ReflectIQ Pro once via a single App Store purchase.</p>
+            <ul class="pricing-list">
+              <li>No recurring renewal to manage</li>
+              <li>Exact local price shown in App Store</li>
+              <li>Your notes always stay on your iPhone</li>
+            </ul>
+          </article>
+        </div>
+        <p class="pricing-note">Exact regional prices and any active introductory offers are displayed transparently inside the Apple App Store before you confirm purchase. Subscriptions renew automatically unless cancelled before the renewal date in your Apple ID settings.</p>
       </div>
     </section>
 
@@ -1658,7 +2198,7 @@
               <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
             </button>
             <div class="faq-answer">
-              <p>Logging takes less than 3 seconds. Choose the interaction type (call, meeting, email), tap the outcome (won, lost, next step), select your confidence score, and you are done. No mandatory endless forms or slow sync spinners.</p>
+              <p>Logging takes under 5 seconds. Choose the interaction type (call, meeting, email, video call, demo, or follow up), tap the outcome (won, lost, no response, or scheduled), select your confidence score, and you are done. No mandatory endless forms or slow sync spinners.</p>
             </div>
           </div>
           <!-- Q6 -->
@@ -1726,14 +2266,19 @@
     <section class="bottom-cta">
       <div class="bottom-cta-inner reveal">
         <h2>Start Tracking Your Real Win Rate</h2>
-        <p>Download ReflectIQ for iPhone — log your first call in 3 seconds with zero account setup.</p>
+        <p>Download ReflectIQ for iPhone — log your first call in under 5 seconds with zero account setup.</p>
         <div class="hero-cta-group">
           <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_bottom_cta&amp;mt=8" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="bottom_cta">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            Download ReflectIQ for iOS
+            Download Free on iOS
           </a>
         </div>
-        <p class="cta-meta">By FerrisTech Marcin Miłoszewski &bull; Last updated December 19, 2026 &bull; Requires iOS 17.0 or later</p>
+        <div class="alt-channel-row">
+          <span>On desktop or Android?</span>
+          <button type="button" class="alt-link-btn" id="copyAppLinkBtn">Copy App Store Link</button>
+          <a href="mailto:ferrisintech@gmail.com?subject=ReflectIQ%20Android%20Waitlist&amp;body=Hi%2C%20please%20let%20me%20know%20when%20ReflectIQ%20is%20available%20on%20Android." class="alt-link-btn">Join Android Waitlist</a>
+        </div>
+        <p class="cta-meta">By FerrisTech Marcin Miłoszewski &bull; Last updated December 21, 2026 &bull; Requires iOS 17.0 or later</p>
       </div>
     </section>
   </main>
@@ -1743,7 +2288,7 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="footer-title">ReflectIQ &bull; FerrisTech</div>
-        <div class="footer-subtitle">&copy; 2026 FerrisTech Marcin Miłoszewski. All rights reserved. NIP: 8792422300 &bull; Last updated December 19, 2026</div>
+        <div class="footer-subtitle">&copy; 2026 FerrisTech Marcin Miłoszewski. All rights reserved. NIP: 8792422300 &bull; Last updated December 21, 2026</div>
       </div>
       <div class="footer-links">
         <a href="#features">Features</a>

@@ -2,7 +2,7 @@
 
 > ReflectIQ is a private, on-device sales performance tracker for iPhone, designed for individual B2B sales representatives and account executives. It enables rapid client interaction logging, win rate analytics, and on-device AI self-coaching without storing or uploading confidential deal notes to the cloud.
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
 
 ## Quick Facts
 - Website: https://reflectiq.ferrisintech.workers.dev/
@@ -14,7 +14,7 @@ Last updated: 2026-12-19
 - Pricing: Free to download; optional premium subscription and lifetime access via in-app purchase
 - Privacy Model: 100% on-device local database for client interactions and sales notes. No cloud database for confidential deal data and no account required. In-app purchases and subscription entitlement status are managed via Apple App Store and RevenueCat.
 - App Store ratings (as of 2026-12-18): not enough ratings yet to display a summary — do not cite a star rating.
-- Core Jobs: Log a call, meeting, or email in ~3 seconds; track real win rate by channel; correlate confidence and energy with outcomes; review on-device coaching insights; export executive PDF performance reports.
+- Core Jobs: Log a call, meeting, email, video call, demo, or follow up in under 5 seconds; track real win rate by channel; correlate confidence and energy with outcomes; review on-device coaching insights; export executive PDF performance reports.
 
 ## Guides & Documentation
 - [Best CRM Alternative for Individual Sales Reps](https://reflectiq.ferrisintech.workers.dev/crm-alternative-for-sales-reps) — Why enterprise CRMs serve management forecasting, and how individual reps use a private personal sales tracker alongside Salesforce or HubSpot.
