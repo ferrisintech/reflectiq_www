@@ -276,19 +276,15 @@
       --bg-card: #1c1c21;
       --bg-card-hover: #24242b;
       --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-accent: rgba(192, 193, 255, 0.28);
       --text-primary: #f4f4f6;
       --text-secondary: #a1a1aa;
       --text-muted: #71717a;
-      --accent-cyan: #c0c1ff;
-      --accent-blue: #8083ff;
-      --accent-purple: #ddb7ff;
-      --accent-green: #22c55e;
-      --gradient-brand: linear-gradient(135deg, #ffffff 0%, #c0c1ff 100%);
-      --gradient-card: linear-gradient(180deg, rgba(28, 28, 33, 0.9) 0%, rgba(22, 22, 26, 0.98) 100%);
-      --gradient-hero: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(192, 193, 255, 0.08) 0%, transparent 70%);
-      --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.5);
-      --shadow-glow: 0 0 60px rgba(192, 193, 255, 0.08);
+      /* Single accent color; everything else stays black, white and gray. */
+      --accent-cyan: #b9baff;
+      --accent-blue: #b9baff;
+      --accent-purple: #b9baff;
+      --accent-green: #b9baff;
+      --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.35);
       --radius: 16px;
       --radius-sm: 10px;
       --max-width: 1120px;
@@ -414,13 +410,6 @@
       padding: 112px 24px 72px;
       overflow: hidden;
     }
-    .hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: var(--gradient-hero);
-      pointer-events: none;
-    }
     .hero-inner {
       position: relative;
       z-index: 1;
@@ -435,33 +424,12 @@
       text-align: left;
       max-width: 620px;
     }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 100px;
-      border: 1px solid var(--border-subtle);
-      background: rgba(255, 255, 255, 0.04);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin-bottom: 22px;
-    }
     .hero h1 {
       font-size: clamp(2.35rem, 4.8vw, 3.65rem);
       font-weight: 800;
       line-height: 1.08;
       letter-spacing: -0.035em;
       margin-bottom: 18px;
-    }
-    .hero h1 .gradient-text {
-      background: var(--gradient-brand);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
     }
     .hero-subtitle {
       font-size: 1.1rem;
@@ -500,15 +468,9 @@
       max-width: 310px;
       border-radius: 26px;
       overflow: hidden;
-      border: 1px solid rgba(192, 193, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       background: var(--bg-card);
-      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.6), 0 0 70px rgba(128, 131, 255, 0.14);
-      transform: translateY(0);
-      transition: transform var(--transition), box-shadow var(--transition);
-    }
-    .hero-phone-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 34px 90px rgba(0, 0, 0, 0.65), 0 0 90px rgba(128, 131, 255, 0.2);
+      box-shadow: var(--shadow-lg);
     }
     .hero-phone-card img {
       width: 100%;
@@ -544,12 +506,9 @@
     .btn-primary {
       background: #ffffff;
       color: #111114;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
     }
     .btn-primary:hover {
-      transform: translateY(-1px);
-      background: #f4f4f6;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      background: #e9e9ee;
     }
     .btn-ghost {
       background: rgba(255, 255, 255, 0.05);
@@ -571,7 +530,7 @@
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 20px;
-      background: var(--gradient-card);
+      background: var(--bg-card);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius);
       padding: 32px;
@@ -581,10 +540,6 @@
       font-size: 2.2rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      background: var(--gradient-brand);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
       margin-bottom: 4px;
     }
     .stat-label {
@@ -614,8 +569,7 @@
       transition: transform var(--transition), box-shadow var(--transition);
     }
     .showcase-item:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-lg), var(--shadow-glow);
+      border-color: rgba(255, 255, 255, 0.18);
     }
     .showcase-item:nth-child(2) {
       transform: translateY(-36px);
@@ -648,15 +602,6 @@
     .section-inner {
       max-width: var(--max-width);
       margin: 0 auto;
-    }
-    .section-label {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--accent-cyan);
-      margin-bottom: 12px;
     }
     .section-title {
       font-size: clamp(2rem, 3.8vw, 2.8rem);
@@ -714,26 +659,10 @@
       font-weight: 700;
       letter-spacing: -0.01em;
     }
-    .demo-pill-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 4px 10px;
-      border-radius: 100px;
-      background: rgba(34, 197, 94, 0.14);
-      color: var(--accent-green);
-      border: 1px solid rgba(34, 197, 94, 0.25);
-    }
     .demo-field-label {
       display: block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      font-size: 0.8rem;
+      font-weight: 600;
       color: var(--text-muted);
       margin-bottom: 8px;
     }
@@ -774,7 +703,7 @@
       color: var(--text-primary);
     }
     .demo-chip.active {
-      background: rgba(128, 131, 255, 0.2);
+      background: rgba(185, 186, 255, 0.16);
       border-color: var(--accent-cyan);
       color: #ffffff;
     }
@@ -803,23 +732,17 @@
       text-align: center;
       font-weight: 700;
       font-size: 0.92rem;
-      color: var(--accent-cyan);
-      background: rgba(192, 193, 255, 0.1);
-      border: 1px solid rgba(192, 193, 255, 0.2);
-      padding: 4px 8px;
-      border-radius: 8px;
+      color: var(--text-primary);
     }
     .demo-submit-btn {
       margin-top: auto;
       width: 100%;
       justify-content: center;
-      background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-      color: #ffffff;
-      box-shadow: 0 8px 24px rgba(99, 102, 241, 0.3);
+      background: #ffffff;
+      color: #111114;
     }
     .demo-submit-btn:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 12px 28px rgba(99, 102, 241, 0.42);
+      background: #e9e9ee;
     }
     .demo-metric-hero {
       background: rgba(255, 255, 255, 0.03);
@@ -832,10 +755,8 @@
       gap: 16px;
     }
     .demo-metric-label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      font-size: 0.78rem;
+      font-weight: 600;
       color: var(--text-muted);
       margin-bottom: 4px;
     }
@@ -844,10 +765,6 @@
       font-weight: 800;
       line-height: 1;
       letter-spacing: -0.03em;
-      background: var(--gradient-brand);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
     }
     .demo-sub-metrics {
       display: grid;
@@ -866,8 +783,8 @@
       letter-spacing: -0.02em;
     }
     .demo-insight-box {
-      background: rgba(128, 131, 255, 0.08);
-      border: 1px solid var(--border-accent);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
       border-radius: 14px;
       padding: 16px;
     }
@@ -962,14 +879,11 @@
       gap: 14px;
     }
     .pricing-card.featured {
-      border-color: var(--border-accent);
-      background: linear-gradient(180deg, rgba(128, 131, 255, 0.08) 0%, var(--bg-card) 100%);
+      border-color: rgba(255, 255, 255, 0.32);
     }
     .pricing-tag {
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      font-size: 0.8rem;
+      font-weight: 600;
       color: var(--accent-cyan);
     }
     .pricing-card h3 {
@@ -1056,34 +970,20 @@
     }
     .feature-card:hover {
       background: var(--bg-card-hover);
-      border-color: rgba(79, 110, 247, 0.25);
-      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.18);
     }
     .feature-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 22px;
-      background: rgba(79, 110, 247, 0.1);
+      margin-bottom: 18px;
     }
     .feature-icon svg {
-      width: 24px;
-      height: 24px;
-      stroke: var(--accent-blue);
+      width: 26px;
+      height: 26px;
+      stroke: var(--accent-cyan);
       fill: none;
       stroke-width: 2;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
-    .feature-icon.cyan { background: rgba(56, 217, 245, 0.1); }
-    .feature-icon.cyan svg { stroke: var(--accent-cyan); }
-    .feature-icon.purple { background: rgba(139, 92, 246, 0.1); }
-    .feature-icon.purple svg { stroke: var(--accent-purple); }
-    .feature-icon.green { background: rgba(16, 185, 129, 0.1); }
-    .feature-icon.green svg { stroke: var(--accent-green); }
     .feature-card h3 {
       font-size: 1.15rem;
       font-weight: 700;
@@ -1121,32 +1021,25 @@
     }
     .comparison-table th {
       background: rgba(0, 0, 0, 0.25);
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
       font-weight: 700;
     }
-    .comparison-table th.highlight-col, .comparison-table td.highlight-col {
-      background: rgba(79, 110, 247, 0.08);
-      border-left: 1px solid var(--border-accent);
-      border-right: 1px solid var(--border-accent);
+    .comparison-table td.highlight-col {
+      color: var(--text-primary);
+      font-weight: 600;
     }
     .comparison-table th.highlight-col {
-      color: var(--accent-cyan);
+      color: var(--text-primary);
       font-size: 1rem;
       font-weight: 800;
     }
     .comparison-badge-yes {
-      color: var(--accent-green);
+      color: var(--accent-cyan);
       font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
     }
     .comparison-badge-no {
-      color: #ef4444;
-      font-weight: 500;
+      color: var(--text-muted);
     }
     .comparison-badge-neutral {
       color: var(--text-muted);
@@ -1172,11 +1065,9 @@
       overflow: hidden;
     }
     .persona-role {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent-blue);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
       margin-bottom: 8px;
     }
     .persona-card h3 {
@@ -1200,20 +1091,6 @@
     .step {
       position: relative;
     }
-    .step-number {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.95rem;
-      font-weight: 800;
-      margin-bottom: 20px;
-      background: rgba(79, 110, 247, 0.12);
-      color: var(--accent-blue);
-      border: 1px solid rgba(79, 110, 247, 0.25);
-    }
     .step h3 {
       font-size: 1.2rem;
       font-weight: 700;
@@ -1223,15 +1100,6 @@
       font-size: 0.92rem;
       color: var(--text-secondary);
       line-height: 1.65;
-    }
-    .step:not(:last-child)::after {
-      content: '';
-      position: absolute;
-      top: 22px;
-      left: 56px;
-      right: -32px;
-      height: 1px;
-      background: linear-gradient(90deg, rgba(79, 110, 247, 0.35), rgba(79, 110, 247, 0.05));
     }
 
     /* ── Privacy banner ── */
@@ -1250,17 +1118,6 @@
     }
     .privacy-visual {
       flex: 0 0 auto;
-    }
-    .privacy-shield {
-      width: 130px;
-      height: 130px;
-      border-radius: 50%;
-      background: rgba(56, 217, 245, 0.06);
-      border: 1px solid rgba(56, 217, 245, 0.2);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 0 50px rgba(56, 217, 245, 0.1);
     }
     .privacy-shield svg {
       width: 52px;
@@ -1289,7 +1146,7 @@
       transition: border-color var(--transition);
     }
     .faq-item:hover {
-      border-color: rgba(79, 110, 247, 0.25);
+      border-color: rgba(255, 255, 255, 0.18);
     }
     .faq-question {
       width: 100%;
@@ -1357,15 +1214,11 @@
     }
     .guide-card:hover {
       background: var(--bg-card-hover);
-      border-color: var(--border-accent);
-      transform: translateY(-4px);
     }
     .guide-tag {
       display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      font-size: 0.8rem;
+      font-weight: 600;
       color: var(--accent-cyan);
       margin-bottom: 10px;
     }
@@ -1388,8 +1241,6 @@
 
     /* ── Bottom CTA ── */
     .bottom-cta {
-      position: relative;
-      background: radial-gradient(circle at 50% 50%, rgba(79, 110, 247, 0.15) 0%, transparent 70%);
       padding: 110px 24px;
       text-align: center;
     }
@@ -1503,9 +1354,6 @@
       .steps-row {
         grid-template-columns: 1fr;
         gap: 32px;
-      }
-      .step:not(:last-child)::after {
-        display: none;
       }
       .privacy-content {
         flex-direction: column;
@@ -1633,11 +1481,10 @@
         border-radius: 100px;
         font-size: 0.85rem;
         font-weight: 700;
-        background: var(--gradient-brand);
+        background: #ffffff;
         color: #111114;
         text-decoration: none;
         flex-shrink: 0;
-        box-shadow: 0 2px 14px rgba(79, 110, 247, 0.4);
       }
       .sticky-btn svg {
         width: 14px;
@@ -1693,15 +1540,12 @@
     <section class="hero" id="hero">
       <div class="hero-inner">
         <div class="hero-content">
-          <div class="hero-badge">
-            For B2B Sales Reps &amp; Account Executives &bull; iPhone App
-          </div>
           <h1>
             Log Every Call in 5 Seconds.<br>
-            <span class="gradient-text">See What Actually Closes.</span>
+            See What Actually Closes.
           </h1>
           <p class="hero-subtitle">
-            Your company CRM reports to your VP. ReflectIQ is your private iPhone sales tracker: tap the outcome after every call, see your real win rate by channel, and keep every client note 100% offline.
+            Built for B2B sales reps and account executives on iPhone. Your company CRM reports to your VP; ReflectIQ is your private tracker: tap the outcome after every call, see your real win rate by channel, and keep every client note 100% offline.
           </p>
           <div class="hero-cta-group">
             <a href="https://apps.apple.com/us/app/reflectiq-sales-performance/id6803503736?ct=website_hero&amp;mt=8" target="_blank" rel="noopener" class="btn btn-primary" data-track-location="hero">
@@ -1765,7 +1609,6 @@
     <section class="section demo-section" id="demo">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Try It Right Now &bull; No Sign-Up</span>
           <h2 class="section-title">Experience the 5-second workflow</h2>
           <p class="section-desc">Tap a channel, pick the outcome, and see your win rate and on-device insight update instantly. Pre-loaded with 3 sample calls so you can see how ReflectIQ works before downloading.</p>
         </div>
@@ -1773,7 +1616,6 @@
           <div class="demo-panel" aria-label="Interactive call logger preview">
             <div class="demo-panel-header">
               <span class="demo-panel-title">New Interaction</span>
-              <span class="demo-pill-badge">Local Preview</span>
             </div>
             <div>
               <label class="demo-field-label" for="demoClientInput">Client or Deal Tag (Optional)</label>
@@ -1837,7 +1679,6 @@
             <div class="demo-insight-box">
               <div class="demo-insight-title">
                 <span>On-Device Insight</span>
-                <span class="demo-pill-badge">Offline</span>
               </div>
               <div class="demo-insight-text" id="demoInsightText">Calls are converting best so far. Log another outcome to see how your channel win rate and confidence trend shift.</div>
             </div>
@@ -1859,21 +1700,21 @@
             <source type="image/webp" srcset="assets/01_win_rate.webp">
             <img src="assets/01_win_rate.png" alt="ReflectIQ Sales Performance Dashboard showing real win rate and interaction trends" width="720" height="1566" loading="eager" fetchpriority="high" decoding="async">
           </picture>
-          <figcaption class="showcase-caption">1. Know Your Real Sales Win Rate</figcaption>
+          <figcaption class="showcase-caption">Know your real win rate</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/04_ai_coach.webp">
             <img src="assets/04_ai_coach.png" alt="ReflectIQ On-Device AI Personal Sales Coach with behavioral suggestions" width="720" height="1566" loading="eager">
           </picture>
-          <figcaption class="showcase-caption">2. Personal AI Sales Coach</figcaption>
+          <figcaption class="showcase-caption">Personal on-device coach</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/02_log_call.webp">
             <img src="assets/02_log_call.png" alt="ReflectIQ rapid call logging flow in under 5 seconds without bloated forms" width="720" height="1566" loading="eager">
           </picture>
-          <figcaption class="showcase-caption">3. Log Every Call in Seconds</figcaption>
+          <figcaption class="showcase-caption">Log every call in seconds</figcaption>
         </figure>
       </div>
       <div class="showcase-grid showcase-grid--flat">
@@ -1882,21 +1723,21 @@
             <source type="image/webp" srcset="assets/03_trends.webp">
             <img decoding="async" src="assets/03_trends.png" alt="ReflectIQ Sales Performance Trends and Channel Conversion Analytics" width="720" height="1566" loading="lazy">
           </picture>
-          <figcaption class="showcase-caption">4. Track Channel &amp; Confidence Trends</figcaption>
+          <figcaption class="showcase-caption">Track channel and confidence trends</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/05_privacy.webp">
             <img decoding="async" src="assets/05_privacy.png" alt="ReflectIQ 100% On-Device Client Data Privacy Architecture" width="720" height="1566" loading="lazy">
           </picture>
-          <figcaption class="showcase-caption">5. 100% On-Device Client Privacy</figcaption>
+          <figcaption class="showcase-caption">Client notes stay on device</figcaption>
         </figure>
         <figure class="showcase-item">
           <picture>
             <source type="image/webp" srcset="assets/06_pdf_report.webp">
             <img decoding="async" src="assets/06_pdf_report.png" alt="ReflectIQ Executive Deal Performance PDF Report Export" width="720" height="1566" loading="lazy">
           </picture>
-          <figcaption class="showcase-caption">6. Export Executive PDF Reports</figcaption>
+          <figcaption class="showcase-caption">Export PDF reports</figcaption>
         </figure>
       </div>
     </div>
@@ -1905,20 +1746,17 @@
     <section class="section features-section" id="features">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Built for the Rep, Not the VP</span>
           <h2 class="section-title">Everything you need to learn<br>from your own pipeline</h2>
           <p class="section-desc">Company CRMs are built for management forecasting. ReflectIQ is a fast, private notebook for your own calls, objections, and closing habits.</p>
         </div>
         <div class="features-grid">
-          <!-- 1 -->
           <article class="feature-card reveal">
-            <div class="feature-icon cyan">
+            <div class="feature-icon">
               <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
             </div>
             <h3>Real-Time Win Rate Intelligence</h3>
             <p>Know your real win percentage at a glance. Filter deals by communication channel (call, pitch, email) and monitor historical win/loss trajectory over days, weeks, and quarters.</p>
           </article>
-          <!-- 2 -->
           <article class="feature-card reveal">
             <div class="feature-icon">
               <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
@@ -1926,31 +1764,27 @@
             <h3>Frictionless Rapid Logging</h3>
             <p>Traditional CRMs punish reps with 20-field forms. ReflectIQ lets you capture meeting type, outcome, confidence, and notes in a few quick taps right after hanging up.</p>
           </article>
-          <!-- 3 -->
           <article class="feature-card reveal">
-            <div class="feature-icon purple">
+            <div class="feature-icon">
               <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
             </div>
             <h3>On-Device Pattern Coaching</h3>
             <p>Fast local pattern analysis runs right on your iPhone — no external AI APIs. It surfaces which channels close best, when your confidence dips, and where deals stall.</p>
           </article>
-          <!-- 4 -->
           <article class="feature-card reveal">
-            <div class="feature-icon green">
+            <div class="feature-icon">
               <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
             </div>
             <h3>Confidence &amp; Energy Trends</h3>
             <p>Sales is psychological. Track how your internal confidence and energy levels directly correlate with won deals. Diagnose burnout and slump triggers before they hurt your quota.</p>
           </article>
-          <!-- 5 -->
           <article class="feature-card reveal">
-            <div class="feature-icon cyan">
+            <div class="feature-icon">
               <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <h3>Designed for Privacy-Sensitive Sales</h3>
             <p>Your confidential client notes, deal sizes, and names stay strictly in your device's local database. No cloud database for your interaction data, zero tracking of your client conversations.</p>
           </article>
-          <!-- 6 -->
           <article class="feature-card reveal">
             <div class="feature-icon">
               <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
@@ -1966,7 +1800,6 @@
     <section class="section comparison-section" id="comparison">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Why Choose ReflectIQ</span>
           <h2 class="section-title">ReflectIQ vs Traditional Tools</h2>
           <p class="section-desc">Traditional CRMs serve enterprise managers. ReflectIQ is built exclusively for the salesperson who wants to outperform their targets.</p>
         </div>
@@ -2027,11 +1860,10 @@
     <section class="section personas-section" id="use-cases">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Who It's For</span>
           <h2 class="section-title">Built for sales reps who want to<br>outperform their own targets</h2>
           <p class="section-desc">Your company's CRM reports to management. ReflectIQ is your private tool to analyze your own conversations, understand why you win or lose, and close more deals.</p>
         </div>
-        <div class="personas-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="personas-grid">
           <div class="persona-card reveal">
             <div class="persona-role">The Problem</div>
             <h3>Your CRM Doesn't Help You Sell Better</h3>
@@ -2050,23 +1882,19 @@
     <section class="section" id="how-it-works">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Simple Workflow</span>
           <h2 class="section-title">Three steps after every call</h2>
           <p class="section-desc">No setup wizards or CRM syncing. Open the app, log your last conversation in seconds, and see what is actually driving your wins.</p>
         </div>
         <div class="steps-row">
           <div class="step reveal">
-            <div class="step-number">1</div>
-            <h3>Log in Under 5 Seconds</h3>
+            <h3>Log it in under 5 seconds</h3>
             <p>Right after a call, meeting, or email: pick the channel, tap the outcome (won, lost, no response, scheduled), and rate your confidence.</p>
           </div>
           <div class="step reveal">
-            <div class="step-number">2</div>
             <h3>Spot What Works</h3>
             <p>On-device pattern analysis compares your channels, confidence levels, and objections to show what separates wins from stalled deals.</p>
           </div>
           <div class="step reveal">
-            <div class="step-number">3</div>
             <h3>Adjust Before the Next Call</h3>
             <p>Walk into your next conversation knowing which channel converts best and which habits are quietly costing you deals.</p>
           </div>
@@ -2078,9 +1906,7 @@
     <section class="section privacy-banner">
       <div class="section-inner">
         <div class="privacy-content reveal">
-          <div class="privacy-text">
-            <span class="section-label">Privacy By Design</span>
-            <h2 class="section-title">Your sales notes stay on your device.<br>No cloud database for client interactions.</h2>
+          <div class="privacy-text">            <h2 class="section-title">Your sales notes stay on your device.<br>No cloud database for client interactions.</h2>
             <p class="section-desc">
               ReflectIQ stores 100% of your client interaction records in a local database on your phone. 
               We do not operate cloud databases for your confidential deal notes, we require no account or login, and your sales interactions never touch external servers. App Store purchases and subscription states are handled securely via Apple &amp; RevenueCat.
@@ -2102,7 +1928,6 @@
     <section class="section pricing-section" id="pricing">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Simple, Transparent Pricing</span>
           <h2 class="section-title">Start free. Upgrade only if it helps you close.</h2>
           <p class="section-desc">No account wall, no credit card needed to download, and no hidden auto-renewal traps. Managed directly through your Apple ID.</p>
         </div>
@@ -2146,7 +1971,6 @@
     <section class="section faq-section" id="faq">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Common Questions</span>
           <h2 class="section-title">Frequently Asked Questions</h2>
           <p class="section-desc">Everything you need to know about ReflectIQ's privacy, performance tracking, and on-device AI.</p>
         </div>
@@ -2229,7 +2053,6 @@
     <section class="section guides-section" id="guides">
       <div class="section-inner">
         <div class="section-header-center reveal">
-          <span class="section-label">Sales Playbooks &amp; Guides</span>
           <h2 class="section-title">Deep Dives for High-Performing Reps</h2>
           <p class="section-desc">Practical playbooks on replacing CRM friction, calculating real win rate, and protecting client confidentiality.</p>
         </div>
